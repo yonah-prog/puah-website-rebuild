@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "puah-site",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8765"],
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "node scripts/build.mjs && node scripts/serve.mjs 8765"],
       "port": 8765
     }
   ]
