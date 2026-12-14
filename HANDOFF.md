@@ -16,7 +16,7 @@ node scripts/build.mjs && node scripts/serve.mjs 8765   # local preview at http:
   `~/.claude/projects/<this-folder's-path-with-dashes>/memory/`.
 
 ## Live right now (temporary campaign)
-- Popup with the Chanukah banner linking to https://www.rayze.it/spinforamiracle. It has no end date
+- Popup with the Spin for a Miracle banner (`img/spin-for-a-miracle.jpg`) linking to https://www.rayze.it/spinforamiracle. It has no end date
   (the Dec 13 auto-stop was removed on 2026-12-13). Code: block marked `CHANUKAH 2026 CAMPAIGN POPUP`
   near the end of `index.html`.
 - All 5 Donate links point to https://www.rayze.it/spinforamiracle.
@@ -25,7 +25,7 @@ node scripts/build.mjs && node scripts/serve.mjs 8765   # local preview at http:
 1. **When the campaign ends: switch the Donate links back.** Replace every
    `https://www.rayze.it/spinforamiracle` in `index.html` with
    `https://americanfriendsofpuah.networkforgood.com/projects/31029-tough-questions-real-answers`,
-   delete the popup block (and optionally `img/chanukah-2026.jpg`), then commit and push.
+   delete the popup block (and optionally `img/spin-for-a-miracle.jpg`), then commit and push.
 2. Still waiting on PUAH (see `REVIEW-ROUND-4.md`): Elimor Ryzman's bio and photo;
    whether `img/photos/denise-h.jpg` is Denise Hirsch; Brian Levine's Drive photos.
 3. `images/` (20 MB of original photos, already converted into `img/`) is not in git; it is only on
