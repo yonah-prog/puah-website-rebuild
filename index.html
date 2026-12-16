@@ -291,6 +291,24 @@
   .v2 .v2-split-head.on-dark p{color:#a9bcc4;font-size:16.5px;margin:0;}
   .v2 .v2-center-head{text-align:center;max-width:760px;margin:0 auto 48px;}
   .v2 .v2-center-head .v2-muted{margin-top:12px;font-size:13px;}
+
+  /* Ask-the-Rabbi call to action: sidebar on article pages, band on home */
+  .v2 .faq-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px;align-items:start;margin-top:22px;}
+  .v2 .faq-layout .faq-list{display:grid;gap:16px;}
+  .v2 .ask-cta{background:radial-gradient(420px 260px at 100% 0%,rgba(47,154,149,.35),transparent 70%),var(--v2-deep);color:#fff;border-radius:20px;padding:30px;position:sticky;top:96px;}
+  .v2 .ask-cta .eyebrow{color:#7fe0c9;margin-bottom:10px;}
+  .v2 .ask-cta h3{color:#fff;font-size:24px;line-height:1.2;margin:0 0 12px;}
+  .v2 .ask-cta p{color:#c9d6db;margin:0 0 16px;font-size:15px;line-height:1.55;}
+  .v2 .ask-cta ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:8px;font-size:14.5px;}
+  .v2 .ask-cta li{padding-left:24px;position:relative;color:#fff;}
+  .v2 .ask-cta li:before{content:"\2713";position:absolute;left:0;color:#7fe0c9;font-weight:700;}
+  .v2 .ask-cta .v2-btn{background:#fff;color:var(--v2-ink);border-color:#fff;width:100%;justify-content:center;text-align:center;}
+  .v2 .ask-cta .fine{display:block;margin-top:14px;font-size:13px;color:#a9bcc4;}
+  .v2 .ask-cta .fine a{color:#fff;}
+  .v2 .ask-cta.wide{position:static;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:44px 48px;}
+  .v2 .ask-cta.wide h3{font-size:clamp(26px,2.6vw,34px);font-weight:300;}
+  .v2 .ask-cta.wide ul{margin-bottom:0;}
+  @media(max-width:860px){.v2 .faq-layout{grid-template-columns:1fr;}.v2 .ask-cta{position:static;}.v2 .ask-cta.wide{grid-template-columns:1fr;gap:20px;padding:30px;}}
   @media(max-width:860px){.v2 .v2-split-head{grid-template-columns:1fr;gap:16px;}.v2 .v2-sec{padding:64px 0;}.v2 .v2-wrap{padding:0 16px;}}
 
   /* placeholders that read as photography */
@@ -870,6 +888,9 @@
     </div>
   </section>
 
+
+  <section class="v2-sec" style="padding-top:0;"><div class="v2-wrap"><div class="ask-cta wide"><div><span class="eyebrow">Ask the Rabbi</span><h3>Have a question you&rsquo;d rather ask privately?</h3><p style="margin:0;">Send it to PUAH&rsquo;s rabbis and advisors. It&rsquo;s free of charge, completely discreet, and nothing you share leaves our team without your permission.</p></div><div><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" style="margin-top:20px;" href="/contact#ask" onclick="return askRabbi('')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></div></div></div></section>
+
   <!-- SERVICES BENTO (inset dark panel) -->
   <div class="v2-inset">
     <div class="v2-wrap">
@@ -1334,14 +1355,21 @@
     </div>
   </div></section>
   <section class="alt"><div class="wrap">
-    <span class="eyebrow">Recently asked</span>
-    <h2>Recently answered questions</h2>
-    <div class="grid g1" style="margin-top:22px;display:grid;gap:18px;">
-      <div class="card"><div class="tag">Family Purity</div><p style="margin:12px 0 8px;"><strong>Q.</strong> I had my IUD removed today and there was no bleeding. Am I a niddah?</p><p class="muted" style="margin:0;"><strong>A.</strong> IUD removal does not automatically render a woman a niddah. The halachic status may depend on how the IUD was removed, whether cervical dilation occurred, and whether any bleeding was observed. In many routine removals without bleeding, a woman may remain tehorah. Because individual circumstances can affect the ruling, it is advisable to confirm the details with a qualified halachic authority.</p></div>
-      <div class="card"><div class="tag">General</div><p style="margin:12px 0 8px;"><strong>Q.</strong> I noticed a small amount of spotting and then received a positive pregnancy test. Does this make me a niddah?</p><p class="muted" style="margin:0;"><strong>A.</strong> B&rsquo;shaa tova! Not all spotting renders a woman a niddah. The halachic status depends on factors such as the colour and amount of blood, where it was found, and the circumstances in which it appeared. Spotting found on certain surfaces may be treated differently under halacha. A qualified rabbi should review the details before a determination is made. It is also important to discuss bleeding during pregnancy with a healthcare professional.</p></div>
-    </div>
-    <div style="margin-top:22px;"><a class="btn ghost" onclick="go('resources')">View all Q&amp;A in the Resource Library ↗</a></div>
-    <p class="note"><b>Design note —</b> The full searchable Q&amp;A archive is a natural fit for the separate Digital Resource Library; the corporate site keeps a light "Ask the Rabbi" intake + a few featured answers.</p>
+    <span class="eyebrow">Common questions</span>
+    <h2>Questions people <em>often ask</em></h2>
+    <p class="v2-muted" style="max-width:62ch;">General answers from PUAH&rsquo;s rabbis. Every situation is different, so if yours isn&rsquo;t here, or the details differ, ask us directly.</p>
+    <div class="faq-layout"><div class="faq-list">
+      <div class="card"><div class="tag">Family Purity</div><p style="margin:12px 0 8px;"><strong>Q.</strong> I had my IUD removed and there was no bleeding. Am I a niddah?</p><p class="muted" style="margin:0;"><strong>A.</strong> IUD removal does not automatically make a woman a niddah. Assuming the cervix was not dilated to about 19mm (three-quarters of an inch), removing the IUD does not render you a niddah, and in our experience doctors do not dilate anywhere near that much for a routine removal. If the procedure was different or you saw bleeding, confirm the details with a rabbi.</p></div>
+      <div class="card"><div class="tag">Family Purity</div><p style="margin:12px 0 8px;"><strong>Q.</strong> I saw a few small spots of blood and then got a positive pregnancy test. Am I a niddah?</p><p class="muted" style="margin:0;"><strong>A.</strong> B&rsquo;shaa tova! Not all spotting makes a woman a niddah. Small spots found on a pantyliner or a tissue, which are not susceptible to tumah, do not render you a niddah. Spotting found on other surfaces or during an internal check depends on its colour, amount and circumstances, so a rabbi should review the details. Please also tell your doctor about any bleeding during pregnancy.</p></div>
+      <div class="card"><div class="tag">Family Purity</div><p style="margin:12px 0 8px;"><strong>Q.</strong> I had a diagnostic hysteroscopy and didn&rsquo;t see any blood. Am I a niddah?</p><p class="muted" style="margin:0;"><strong>A.</strong> In most cases a diagnostic hysteroscopy does not make a woman a niddah. If you saw no blood and no further procedure or test was done on the uterus, you are not considered a niddah.</p></div>
+      <div class="card"><div class="tag">Family Purity</div><p style="margin:12px 0 8px;"><strong>Q.</strong> I&rsquo;m in early pregnancy and saw a brown discharge. Am I a niddah?</p><p class="muted" style="margin:0;"><strong>A.</strong> A brown stain on a coloured garment or from an external wipe does not make you a niddah. If the discharge was found during an internal check, such as on a bedika cloth, it depends on the colour: some brownish shades are not a problem, while others close to red may render a woman a niddah. A PUAH advisor can help you decide whether the colour should be shown to a rabbi.</p></div>
+      <div class="card"><div class="tag">Family Purity</div><p style="margin:12px 0 8px;"><strong>Q.</strong> My bleeding stopped a month after giving birth. Do I have to wait 40 days before going to the mikvah?</p><p class="muted" style="margin:0;"><strong>A.</strong> No. Once the bleeding has stopped you may make a hefsek tahara and begin the seven clean days; there is no need to wait 40 days. Be aware that it is very common for bleeding to stop a few weeks after birth and start again a week or so later, and any renewed bleeding would make you a niddah again.</p></div>
+      <div class="card"><div class="tag">Intimacy</div><p style="margin:12px 0 8px;"><strong>Q.</strong> I saw blood during or right after relations, a few days before my period was due. Did we do something wrong?</p><p class="muted" style="margin:0;"><strong>A.</strong> If relations were permitted at that time and there were no warning signs beforehand, then even if there was blood during relations there was no transgression at all. It is a complete ones, a situation beyond your control, and neither of you needs any atonement.</p></div>
+      <div class="card"><div class="tag">Infertility</div><p style="margin:12px 0 8px;"><strong>Q.</strong> We&rsquo;re in our twenties and have been trying for over six months. Should we be worried?</p><p class="muted" style="margin:0;"><strong>A.</strong> Usually not yet. About 85% of couples under 35 conceive within a year of trying, so six months without a pregnancy is well within the normal range and is no indication of a fertility problem on its own. If there are unusual details in your situation, or a year passes, call one of our advisors and we will help you with next steps.</p></div>
+      <div class="card"><div class="tag">Infertility</div><p style="margin:12px 0 8px;"><strong>Q.</strong> My cycles are short and we haven&rsquo;t conceived. Could I be ovulating before mikvah night?</p><p class="muted" style="margin:0;"><strong>A.</strong> Possibly. Ovulation usually happens about 14 days before the next period, so with a 26-day cycle it may come around day 12, close to or before mikvah night after a hefsek tahara on day 5 and seven clean days. Ovulation tests from a pharmacy can show when you ovulate. If it is before the mikvah, there are solutions: our rabbis may find a halachically permitted way to go to the mikvah earlier, and there are medical and natural ways to delay ovulation. Every case is individual, so speak with us before changing anything.</p></div>
+      <div class="card"><div class="tag">Infertility</div><p style="margin:12px 0 8px;"><strong>Q.</strong> The doctor wants a semen analysis. How is it done according to halacha?</p><p class="muted" style="margin:0;"><strong>A.</strong> There are several methods. The most preferred is a post-coital test, where the couple has relations and the doctor then collects the sample from the woman. If that isn&rsquo;t offered, the next option is to have relations and collect the semen that leaves the woman&rsquo;s body in a sterile cup, delivered to the lab within about an hour. Another method uses a special medical collection condom during relations. Details of each case can change the psak, so speak with a PUAH advisor first.</p></div>
+      <div class="card"><div class="tag">Infertility</div><p style="margin:12px 0 8px;"><strong>Q.</strong> Is it permissible for a single woman to freeze her eggs?</p><p class="muted" style="margin:0;"><strong>A.</strong> Many poskim permit, and even encourage, egg freezing. PUAH guides many women through it in consultation with leading poskim, with strict adherence to halacha and a hopeful outlook toward building a Jewish home. Speak with one of our advisors to learn about the process and how PUAH can help.</p></div>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
 </div>
 
@@ -2434,7 +2462,7 @@
       <p class="muted" style="margin-top:22px;">PUAH, P.O. Box 297185, Brooklyn, NY 11229</p>
       <div class="social"><a href="https://www.instagram.com/puah_fertility/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/puahfertility/" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/channel/UC3PupKMKMuC_6Pj9i2-KdGA" target="_blank" rel="noopener">YouTube</a></div>
     </div>
-    <div class="card">
+    <div class="card" id="ask">
       <h3 style="margin-top:0;">Ask our rabbinic advisors</h3>
       <form class="form" data-inbox="rabbi" data-subject="Consultation request" onsubmit="return sendForm(this)">
         <div class="row2"><div><label>First name</label><input name="First name" type="text" autocomplete="given-name" required></div><div><label>Last name (optional)</label><input name="Last name" type="text" autocomplete="family-name"></div></div>
@@ -2475,12 +2503,11 @@
   <section class="faq-sec" style="padding-top:0;"><div class="wrap">
     <span class="eyebrow">Common questions</span>
     <h2>Questions couples <em>ask us</em></h2>
-    <div style="display:grid;gap:16px;margin-top:22px;">
+    <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">Which stages of IVF need rabbinic supervision (hashgacha)?</h3><p class="muted" style="margin:0 0 10px;">Supervision matters most when sperm, eggs or embryos are out of the couple's sight and could be confused with another couple's. The most sensitive stages are collection and labeling, laboratory processing, and the final placement of sperm or embryos. Because details depend on the clinic and procedure, arrange hashgacha before any material is collected.</p><a class="link" href="https://www.puahlibrary.org/article/which-stages-require-hashgacha" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">What if IVF egg retrieval falls on Shabbos?</h3><p class="muted" style="margin:0 0 10px;">Retrieval is timed about 35 to 36 hours after the trigger shot, so adjusting the trigger within what is medically appropriate can often move it off Shabbos. If retrieval still must happen on Shabbos to avoid losing the cycle, many poskim permit it under specific conditions, with melachos minimized and, where possible, done by non-Jewish staff.</p><a class="link" href="https://www.puahlibrary.org/article/egg-retrieval-on-shabbos" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">What should we do with frozen embryos we don't use?</h3><p class="muted" style="margin:0 0 10px;">Clinics usually offer to keep them frozen, use them for a later pregnancy, donate them to another couple or to research, or let them thaw. Donation raises serious questions of yichus, and poskim differ on the status of an embryo outside the womb, so decide with your rav. The question is rarely urgent.</p><a class="link" href="https://www.puahlibrary.org/article/what-happens-to-frozen-embryos-you-dont-use" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-    </div>
-    <p class="v2-muted" style="margin-top:18px;">Every situation is different. PUAH's rabbis and advisors can help with yours, free and in confidence: <a class="link" href="tel:8889937824">888.993.7824</a>.</p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Starting IVF')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2520,11 +2547,10 @@
   <section class="faq-sec" style="padding-top:0;"><div class="wrap">
     <span class="eyebrow">Common questions</span>
     <h2>Questions couples <em>ask us</em></h2>
-    <div style="display:grid;gap:16px;margin-top:22px;">
+    <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">When should we see a fertility specialist?</h3><p class="muted" style="margin:0 0 10px;">Consider reaching out if you are under 35 and have been trying for a year, or 35 or older and trying for six months. Seek help sooner at age 40 or older, or with irregular cycles, a known reproductive condition, a relevant male medical history, or two or more miscarriages.</p><a class="link" href="https://www.puahlibrary.org/article/when-should-a-couple-seek-help" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Does fertility testing like a hysteroscopy make a woman niddah?</h3><p class="muted" style="margin:0 0 10px;">According to most authorities, no. The instruments used in diagnostic hysteroscopy and hysterosalpingogram do not exceed 3-4 millimeters, below the threshold most authorities consider problematic, and bleeding from the cervical clamp does not cause impurity. Actual bleeding from inside the uterus may require individual review, so consult a qualified rabbinic authority.</p><a class="link" href="https://www.puahlibrary.org/article/does-fertility-testing-render-a-woman-a-niddah" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-    </div>
-    <p class="v2-muted" style="margin-top:18px;">Every situation is different. PUAH's rabbis and advisors can help with yours, free and in confidence: <a class="link" href="tel:8889937824">888.993.7824</a>.</p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Not conceiving yet')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2564,11 +2590,10 @@
   <section class="faq-sec" style="padding-top:0;"><div class="wrap">
     <span class="eyebrow">Common questions</span>
     <h2>Questions couples <em>ask us</em></h2>
-    <div style="display:grid;gap:16px;margin-top:22px;">
+    <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">What if I ovulate before I can go to the mikvah?</h3><p class="muted" style="margin:0 0 10px;">First get a careful medical evaluation: studies have found that most suspected cases of early ovulation have another cause or an underlying condition. Often the real issue is a delay in starting the hefsek tahara, since some colors mistaken for blood may not prevent it. Prompt halachic guidance resolves a significant percentage of these situations.</p><a class="link" href="https://www.puahlibrary.org/article/early-ovulation-and-mikvah-timing" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Is it permitted to delay or shorten my cycle with hormones?</h3><p class="muted" style="margin:0 0 10px;">Halacha does not forbid adjusting the timing of the cycle, and in many situations it is permitted. Any bleeding that appears must still be evaluated under the laws of niddah. Hormonal treatment needs a physician's supervision, and when the goal is conception, the medical plan and halachic calendar should be coordinated with a halachic advisor.</p><a class="link" href="https://www.puahlibrary.org/article/shortening-or-delaying-the-cycle-halachically" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-    </div>
-    <p class="v2-muted" style="margin-top:18px;">Every situation is different. PUAH's rabbis and advisors can help with yours, free and in confidence: <a class="link" href="tel:8889937824">888.993.7824</a>.</p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Short cycles &amp; mikveh timing')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2608,11 +2633,10 @@
   <section class="faq-sec" style="padding-top:0;"><div class="wrap">
     <span class="eyebrow">Common questions</span>
     <h2>Questions couples <em>ask us</em></h2>
-    <div style="display:grid;gap:16px;margin-top:22px;">
+    <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">Does an internal ultrasound make a woman niddah?</h3><p class="muted" style="margin:0 0 10px;">For most women, a transvaginal ultrasound does not affect niddah status, since the probe stays in the vaginal canal and does not open the uterus. Light spotting afterward is usually from minor irritation rather than uterine bleeding, but any bleeding, especially during the seven clean days, is worth bringing to a halachic authority.</p><a class="link" href="https://www.puahlibrary.org/article/transvaginal-ultrasounds-and-niddah" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Is bleeding after an HSG considered niddah blood?</h3><p class="muted" style="margin:0 0 10px;">When bleeding after an HSG is clearly from the cervix or another external source, it is generally considered dam makkah (wound blood) and does not, in and of itself, render a woman a niddah. Bleeding from inside the uterine cavity is a more complex question that should be evaluated by a competent halachic authority.</p><a class="link" href="https://www.puahlibrary.org/article/hsg-and-niddah-status" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-    </div>
-    <p class="v2-muted" style="margin-top:18px;">Every situation is different. PUAH's rabbis and advisors can help with yours, free and in confidence: <a class="link" href="tel:8889937824">888.993.7824</a>.</p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Spotting during treatment')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2652,12 +2676,11 @@
   <section class="faq-sec" style="padding-top:0;"><div class="wrap">
     <span class="eyebrow">Common questions</span>
     <h2>Questions couples <em>ask us</em></h2>
-    <div style="display:grid;gap:16px;margin-top:22px;">
+    <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">Is a semen analysis allowed according to halacha?</h3><p class="muted" style="margin:0 0 10px;">Because of the prohibition of hotza'at zera levatala, a semen analysis requires halachic consideration. The majority of contemporary poskim permit it when it is medically indicated as part of a fertility evaluation, but halacha generally prefers collection methods that preserve the connection to the marital relationship. Consult a rabbinic authority before the sample is collected.</p><a class="link" href="https://www.puahlibrary.org/article/when-does-halacha-allow-for-a-semen-analysis" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">How can a sperm sample be collected in a halachic way?</h3><p class="muted" style="margin:0 0 10px;">For a first semen analysis, the preferred method is often postcoital collection after normal marital relations. When a more reliable sample is needed, as for IUI or IVF, many couples use a sterile collection condom made for fertility treatment. Methods involving relations require that the wife not be in niddah, so involve your doctor and rabbi early.</p><a class="link" href="https://www.puahlibrary.org/article/halachic-methods-of-sperm-procurement-for-fertility-treatment" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Can sperm be found if a semen analysis shows no sperm?</h3><p class="muted" style="margin:0 0 10px;">Possibly. No sperm in the ejaculate does not always mean none is produced; there may be a blockage or very low production. Sperm can sometimes be retrieved directly from the testicle by biopsy, aspiration or micro-TESE, but these procedures raise questions of p'tzua daka that should be discussed with a rabbinic authority.</p><a class="link" href="https://www.puahlibrary.org/article/micro-tese-and-advanced-male-procedures" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-    </div>
-    <p class="v2-muted" style="margin-top:18px;">Every situation is different. PUAH's rabbis and advisors can help with yours, free and in confidence: <a class="link" href="tel:8889937824">888.993.7824</a>.</p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Male fertility')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2697,12 +2720,11 @@
   <section class="faq-sec" style="padding-top:0;"><div class="wrap">
     <span class="eyebrow">Common questions</span>
     <h2>Questions couples <em>ask us</em></h2>
-    <div style="display:grid;gap:16px;margin-top:22px;">
+    <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">Do you sit shiva after a miscarriage?</h3><p class="muted" style="margin:0 0 10px;">In most cases, the formal halachos of aveilus do not apply to a miscarriage, so there is generally no obligation to sit shiva or recite kaddish. This does not minimize the loss. Questions of burial, niddah status and remembrance depend on the stage of pregnancy and the circumstances, and deserve personal rabbinic guidance.</p><a class="link" href="https://www.puahlibrary.org/article/halachos-of-miscarriage" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">When can I go to the mikvah after a miscarriage?</h3><p class="muted" style="margin:0 0 10px;">It depends on the stage of pregnancy, the sex of the fetus when known, and the bleeding pattern afterward. A very early loss is generally treated under the laws of niddah alone, while a later one may also carry yoledet waiting periods. The seven clean days begin only once bleeding stops, so ask a rabbinic authority.</p><a class="link" href="https://www.puahlibrary.org/article/calculating-mikvah-timing-after-miscarriage" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Is it normal to grieve this much after a miscarriage?</h3><p class="muted" style="margin:0 0 10px;">Yes. Grief after miscarriage is a real response to a real loss, has no set timeline, and partners often grieve differently. In the vast majority of cases, miscarriage happens for reasons outside anyone's control. Consider a mental health professional if hopelessness persists, daily functioning suffers weeks later, or you have thoughts of harming yourself.</p><a class="link" href="https://www.puahlibrary.org/article/processing-grief-after-miscarriage" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-    </div>
-    <p class="v2-muted" style="margin-top:18px;">Every situation is different. PUAH's rabbis and advisors can help with yours, free and in confidence: <a class="link" href="tel:8889937824">888.993.7824</a>.</p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Pregnancy loss')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2742,12 +2764,11 @@
   <section class="faq-sec" style="padding-top:0;"><div class="wrap">
     <span class="eyebrow">Common questions</span>
     <h2>Questions couples <em>ask us</em></h2>
-    <div style="display:grid;gap:16px;margin-top:22px;">
+    <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">What is Dor Yeshorim and how does it work?</h3><p class="muted" style="margin:0 0 10px;">Dor Yeshorim tests individuals, often as teenagers, and gives them an ID number instead of their own results. When a match is considered, both parties call in and the system reports only whether they are compatible. Others choose individual screening through a doctor to receive full results; there is no single right path.</p><a class="link" href="https://www.puahlibrary.org/article/genetic-carrier-screening-before-marriage-why-it-matters-in-the-jewish-community" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">What is PGT and does it guarantee a healthy baby?</h3><p class="muted" style="margin:0 0 10px;">Preimplantation genetic testing, done with IVF, examines embryos for a specific genetic or chromosomal issue before transfer, and can dramatically reduce the chance of an affected child for at-risk couples. It does not guarantee a healthy baby: it cannot rule out every disorder, results can be inconclusive, and biopsy carries a small risk.</p><a class="link" href="https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Is NIPT allowed in halacha?</h3><p class="muted" style="margin:0 0 10px;">The test itself, a simple blood draw, raises no inherent halachic concern; the deeper questions are whether to test and how the results will be used. NIPT is a screening test, not a diagnosis, so a positive result calls for confirmatory testing and medical and rabbinic consultation before any conclusion is reached.</p><a class="link" href="https://www.puahlibrary.org/article/nipt-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-    </div>
-    <p class="v2-muted" style="margin-top:18px;">Every situation is different. PUAH's rabbis and advisors can help with yours, free and in confidence: <a class="link" href="tel:8889937824">888.993.7824</a>.</p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Genetic testing')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2787,11 +2808,10 @@
   <section class="faq-sec" style="padding-top:0;"><div class="wrap">
     <span class="eyebrow">Common questions</span>
     <h2>Questions couples <em>ask us</em></h2>
-    <div style="display:grid;gap:16px;margin-top:22px;">
+    <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">Is egg freezing permitted in halacha?</h3><p class="muted" style="margin:0 0 10px;">Leading Torah authorities have addressed egg freezing, and for most women, particularly those with medical need, there is a path forward within halacha. Where it preserves the future ability to fulfill pru u'revu, many poskim view it as permitted. Frozen eggs do not guarantee a pregnancy, and freezing before 35 generally yields the best results.</p><a class="link" href="https://www.puahlibrary.org/article/egg-freezing-every-thing-you-need-to-know" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Can I preserve my fertility before cancer treatment?</h3><p class="muted" style="margin:0 0 10px;">Often, but timing is critical: most options, such as egg, embryo or sperm freezing, must be done before chemotherapy or radiation begins. Each raises halachic questions, including how sperm is collected and laboratory supervision. PUAH says that in nearly all cases, with proper guidance and supervision, a halachically sound path can be found.</p><a class="link" href="https://www.puahlibrary.org/article/fertility-preservation-for-cancer-patients-medical-and-halachic-considerations" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-    </div>
-    <p class="v2-muted" style="margin-top:18px;">Every situation is different. PUAH's rabbis and advisors can help with yours, free and in confidence: <a class="link" href="tel:8889937824">888.993.7824</a>.</p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Egg freezing &amp; preservation')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -3006,6 +3026,8 @@
     var p=resolve(decodeURIComponent((location.hash||'').replace(/^#\/?/,'')).trim());
     return pageExists(p) ? p : 'home';
   }
+  function askRabbi(topic){ try{ if(topic){ sessionStorage.setItem('puahAskTopic', topic.replace(/&amp;/g,'&')); } }catch(e){} pendingScroll='ask'; go('contact'); return false; }
+  function applyAskTopic(){ try{ var t=sessionStorage.getItem('puahAskTopic'); if(!t){return;} sessionStorage.removeItem('puahAskTopic'); var sel=document.querySelector('#page-contact select[name="Topic"]'); if(sel){ sel.value=t; } }catch(e){} }
   function scrollToId(id){ var el=document.getElementById(id); if(el){ el.scrollIntoView({behavior:'smooth'}); } }
   function go(page){
     page=resolve(page);
@@ -3028,6 +3050,7 @@
       var dp=a.getAttribute('data-page');
       a.classList.toggle('active', dp===page || (dp==='about' && page.indexOf('about')===0) || (dp==='services' && (page==='services' || page==='dictionary' || page.indexOf('svc-')===0 || page.indexOf('topic-')===0)) || (dp==='pillars' && (page==='pillars' || page.indexOf('pillar-')===0)) || (dp==='getinvolved' && (page==='getinvolved' || page==='gi-volunteer' || page==='give')) || (dp==='resources' && page==='books'));
     });
+    if(page==='contact'){ applyAskTopic(); }
     if(page==='dictionary'){
       var q=document.getElementById('dict-q');
       if(q){q.value='';}
