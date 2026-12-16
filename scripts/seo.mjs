@@ -170,7 +170,7 @@ const ORG = {
   '@type': 'NGO',
   '@id': ORG_ID,
   name: 'PUAH',
-  alternateName: ['PUAH Fertility', 'American Friends of PUAH'],
+  alternateName: ['PUAH Institute', 'Machon Puah', 'PUAH Fertility', 'American Friends of PUAH'],
   url: SITE + '/',
   logo: SITE + '/img/puah-logo.png',
   image: SITE + '/img/founder.jpg',
@@ -184,7 +184,7 @@ const ORG = {
   areaServed: [{ '@type': 'Country', name: 'United States' }, { '@type': 'Country', name: 'Israel' }, 'Worldwide'],
   contactPoint: [{ '@type': 'ContactPoint', telephone: PHONE, contactType: 'fertility guidance', availableLanguage: ['English', 'Hebrew', 'Spanish', 'French'] }],
   knowsAbout: ['Infertility', 'IVF', 'Halacha and fertility', 'Halachic infertility', 'Niddah and taharas hamishpacha', 'IVF lab supervision (hashgacha)', 'Kosher IVF', 'Male infertility', 'Genetic testing and PGT', 'Egg freezing', 'Pregnancy loss', 'Fertility treatment on Shabbos'],
-  sameAs: ['https://www.instagram.com/puah_fertility/', 'https://www.facebook.com/puahfertility/', 'https://www.youtube.com/channel/UC3PupKMKMuC_6Pj9i2-KdGA'],
+  sameAs: ['https://en.wikipedia.org/wiki/Puah_Institute', 'https://www.wikidata.org/wiki/Q787997', 'https://www.instagram.com/puah_fertility/', 'https://www.facebook.com/puahfertility/', 'https://www.youtube.com/channel/UC3PupKMKMuC_6Pj9i2-KdGA'],
   subjectOf: { '@type': 'WebSite', name: 'PUAH Digital Resource Library', url: 'https://www.puahlibrary.org/' },
 };
 
@@ -230,9 +230,12 @@ function teamPeople(html) {
     .map(([, name, role]) => ({ '@type': 'Person', name: text(name), jobTitle: role ? text(role) : (/Burstein/.test(name) ? 'Founder & Dean' : 'Rabbinic Advisor'), worksFor: { '@id': ORG_ID } }));
 }
 
-function askFaq(html) {
-  return [...html.matchAll(/<strong>Q\.<\/strong>([\s\S]*?)<\/p>\s*<p[^>]*><strong>A\.<\/strong>([\s\S]*?)<\/p>/g)]
-    .map(([, q, a]) => ({ '@type': 'Question', name: text(q), acceptedAnswer: { '@type': 'Answer', text: text(a) } }));
+// Q&A on a page: Ask the Rabbi's "Q. / A." cards, and any card marked
+// class="card faq-item" (an <h3> question followed by a <p> answer).
+function pageFaq(html) {
+  const qa = [...html.matchAll(/<strong>Q\.<\/strong>([\s\S]*?)<\/p>\s*<p[^>]*><strong>A\.<\/strong>([\s\S]*?)<\/p>/g)];
+  const cards = [...html.matchAll(/<div class="card faq-item"[^>]*>\s*<h3[^>]*>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/g)];
+  return [...qa, ...cards].map(([, q, a]) => ({ '@type': 'Question', name: text(q), acceptedAnswer: { '@type': 'Answer', text: text(a) } }));
 }
 
 // JSON-LD for one page: the organization, the site, the page, its breadcrumb,
@@ -273,10 +276,8 @@ export function jsonLd({ id, path, url, title, description, name, html, routes, 
     const people = teamPeople(html);
     if (people.length) page.mainEntity = { '@type': 'ItemList', name: 'PUAH rabbinic team', itemListElement: people.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: p })) };
   }
-  if (id === 'svc-ask') {
-    const qa = askFaq(html);
-    if (qa.length) graph.push({ '@type': 'FAQPage', '@id': url + '#faq', url, mainEntity: qa });
-  }
+  const faq = pageFaq(html);
+  if (faq.length) graph.push({ '@type': 'FAQPage', '@id': url + '#faq', url, mainEntity: faq });
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`;
 }
 
