@@ -11,11 +11,11 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { META, OG_IMAGES, jsonLd, llmsTxt, anchorTerms } from './seo.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public');
 const SITE = 'https://www.puahfertility.org';
-const OG_IMAGE = SITE + '/img/founder.jpg';
 
 // page id -> clean URL. Keep in sync with the redirects in vercel.json.
 export const ROUTES = {
@@ -58,13 +58,7 @@ export const ROUTES = {
 const ALIASES = { 'svc-puahline': ['svc-ask'], 'gi-ecards': ['getinvolved'], 'gi-story': ['about-testimonials', 'share-story'], 'gi-events': ['getinvolved'], 'media': ['resources'], 'home-v1': ['home'] };
 const NOINDEX = new Set(['style-guide']);
 
-// Hand-written titles/descriptions where the page's own heading isn't enough.
-const META = {
-  'home': {
-    title: 'PUAH | Expert Fertility Guidance Rooted in Halacha',
-    description: "Free, confidential fertility guidance from PUAH's rabbis, counselors and doctors: halachic answers, lab supervision and support since 1980.",
-  },
-};
+// Titles, descriptions and structured data for each page live in seo.mjs.
 
 // Page names where the eyebrow isn't a good title.
 const NAMES = {
@@ -111,6 +105,12 @@ if (!starts.length || footerAt < 0) throw new Error('Could not find pages/footer
 const head = src.slice(0, starts[0].at);
 const tail = src.slice(footerAt);
 const blocks = starts.map((s, i) => ({ id: s.id, html: src.slice(s.at, i + 1 < starts.length ? starts[i + 1].at : footerAt) }));
+for (const b of blocks) {
+  // Internal design/content notes are hidden by script in the browser, but crawlers
+  // that don't run scripts (most AI crawlers) would read them, so drop them here.
+  if (b.id !== 'style-guide') b.html = b.html.replace(/<p class="note"[^>]*>[\s\S]*?<\/p>\s*/g, '');
+  if (b.id === 'dictionary') b.html = anchorTerms(b.html);
+}
 
 for (const b of blocks) if (!ROUTES[b.id]) throw new Error(`Page "${b.id}" has no route in scripts/build.mjs`);
 for (const id of Object.keys(ROUTES)) if (!blocks.find((b) => b.id === id)) throw new Error(`Route "${id}" has no page in index.html`);
@@ -124,6 +124,8 @@ const routesScript = `<script>window.__ROUTES=${JSON.stringify(ROUTES)};</script
 const fileFor = (path) => (path === '/' ? 'index.html' : path.slice(1) + '.html');
 const searchIndex = [];
 const sitemap = [];
+const llmsPages = [];
+const nameFor = {};
 
 for (const b of blocks) {
   const path = ROUTES[b.id];
@@ -136,6 +138,8 @@ for (const b of blocks) {
   const title = META[b.id]?.title || (name.includes('PUAH') ? name : `${name} | PUAH`);
   const description = clip(META[b.id]?.description || (lead ? text(lead) : heading), 158);
   const url = SITE + (path === '/' ? '/' : path);
+  const image = SITE + (OG_IMAGES[b.id] || '/img/founder.jpg');
+  nameFor[b.id] = name;
 
   const meta = [
     `<title>${attr(title)}</title>`,
@@ -147,15 +151,14 @@ for (const b of blocks) {
     `<meta property="og:title" content="${attr(title)}">`,
     `<meta property="og:description" content="${attr(description)}">`,
     `<meta property="og:url" content="${url}">`,
-    `<meta property="og:image" content="${OG_IMAGE}">`,
+    `<meta property="og:image" content="${image}">`,
+    '<meta property="og:locale" content="en_US">',
     '<meta name="twitter:card" content="summary_large_image">',
+    `<meta name="twitter:title" content="${attr(title)}">`,
+    `<meta name="twitter:description" content="${attr(description)}">`,
+    `<meta name="twitter:image" content="${image}">`,
     '<link rel="icon" type="image/png" href="/img/puah-logo.png">',
-    b.id === 'home' ? `<script type="application/ld+json">${JSON.stringify({
-      '@context': 'https://schema.org', '@type': 'NGO', name: 'PUAH', url: SITE + '/', logo: SITE + '/img/puah-logo.png',
-      telephone: '+1-888-993-7824', foundingDate: '1980', taxID: '11-3403453',
-      address: { '@type': 'PostalAddress', postOfficeBoxNumber: '297185', addressLocality: 'Brooklyn', addressRegion: 'NY', postalCode: '11229', addressCountry: 'US' },
-      sameAs: ['https://www.instagram.com/puah_fertility/', 'https://www.facebook.com/puahfertility/', 'https://www.youtube.com/channel/UC3PupKMKMuC_6Pj9i2-KdGA'],
-    })}</script>` : '',
+    NOINDEX.has(b.id) ? '' : jsonLd({ id: b.id, path, url, title, description, name, html: b.html, routes: ROUTES, names: (pid) => nameFor[pid] || NAMES[pid] || pid }),
   ].filter(Boolean).join('\n');
 
   const page = b.html.replace(/<div class="page([^"]*)" id="page-/, (_, cls) => `<div class="page${cls.includes('active') ? cls : cls + ' active'}" id="page-`);
@@ -171,6 +174,7 @@ for (const b of blocks) {
     sitemap.push(`  <url><loc>${url}</loc><changefreq>monthly</changefreq><priority>${path === '/' ? '1.0' : path.split('/').length > 2 ? '0.6' : '0.8'}</priority></url>`);
     const body = text(b.html.replace(/<p class="note"[\s\S]*?<\/p>/g, ''));
     searchIndex.push({ id: b.id, title: heading, crumb: eyebrow ? text(eyebrow) : '', text: body });
+    llmsPages.push({ id: b.id, name: title.replace(/ \| PUAH$/, ''), url, description });
   }
 }
 
@@ -184,6 +188,7 @@ for (const b of blocks) {
 writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.join('\n')}\n</urlset>\n`);
 writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /style-guide\n\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync(join(OUT, 'search-index.json'), JSON.stringify(searchIndex));
+writeFileSync(join(OUT, 'llms.txt'), llmsTxt(llmsPages));
 if (existsSync(join(ROOT, 'favicon.ico'))) cpSync(join(ROOT, 'favicon.ico'), join(OUT, 'favicon.ico'));
 
 console.log(`Built ${blocks.length} pages, sitemap with ${sitemap.length} URLs -> public/`);
