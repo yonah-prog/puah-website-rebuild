@@ -55,6 +55,10 @@ export const META = {
     title: 'Ask a Rabbi: Fertility & Halacha Questions | PUAH',
     description: "Ask PUAH's rabbis about infertility, niddah, genetics, high-risk pregnancy and intimacy. Free and completely confidential, by form or at 888.993.7824.",
   },
+  'svc-ask-answers': {
+    title: 'Ask the Rabbi: Answered Questions on Niddah & Fertility | PUAH',
+    description: "44 real questions answered by PUAH's rabbis and advisors: family purity, fertility treatment, pregnancy and genetics. Ask your own, free and confidential.",
+  },
   'svc-lab': {
     title: 'Kosher IVF: Fertility Lab Supervision (Hashgacha) | PUAH',
     description: 'PUAH pioneered hashgacha in fertility labs: discreet, trained supervisors oversee IUI and IVF lab work, trusted by the rabbinic spectrum. Free to families.',
@@ -151,7 +155,7 @@ export const OG_IMAGES = {
   'topic-spotting': '/img/puahline-rabbi.jpg', 'topic-male': '/img/male-fertility.jpg', 'topic-loss': '/img/pregnancy-loss.jpg',
   'topic-genetics': '/img/genetic-testing.jpg', 'topic-preserve': '/img/egg-freezing.jpg', 'svc-lab': '/img/mashgicha-lab.jpg',
   'svc-financial': '/img/paying-for-treatment.jpg', 'svc-guidance': '/img/photos/couple-2.jpg', 'about-team': '/img/team.jpg',
-  'svc-ask': '/img/puahline-rabbi.jpg',
+  'svc-ask': '/img/puahline-rabbi.jpg', 'svc-ask-answers': '/img/puahline-rabbi.jpg',
 };
 
 // Breadcrumb parents for second-level pages.

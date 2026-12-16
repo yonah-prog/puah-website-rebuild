@@ -30,6 +30,7 @@ export const ROUTES = {
   'services': '/services',
   'svc-guidance': '/services/guidance',
   'svc-ask': '/services/ask-the-rabbi',
+  'svc-ask-answers': '/services/ask-the-rabbi/answers',
   'svc-lab': '/services/lab-supervision',
   'svc-shabbos': '/services/shabbos',
   'svc-financial': '/services/financial-assistance',
@@ -64,7 +65,7 @@ const NOINDEX = new Set(['style-guide']);
 const NAMES = {
   'about': 'About PUAH: Jewish Fertility Guidance Since 1980', 'pillars': 'The Three Pillars', 'dictionary': 'Fertility Dictionary', 'style-guide': 'Web Style Guide',
   'about-endorsements': 'Rabbinic Endorsements', 'about-testimonials': 'Stories & Testimonials', 'contact': 'Contact Us',
-  'give': 'Ways to Give', 'resources': 'Digital Resource Library', 'svc-shabbos': 'Shabbos Blood Draws & Injections',
+  'give': 'Ways to Give', 'resources': 'Digital Resource Library', 'svc-shabbos': 'Shabbos Blood Draws & Injections', 'svc-ask-answers': 'Ask the Rabbi: Answered Questions',
   'topic-ttc': 'Trying to Conceive', 'topic-preserve': 'Egg Freezing & Fertility Preservation',
 };
 
