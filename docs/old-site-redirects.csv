@@ -1,0 +1,1016 @@
+old_url,new_url,action,kind,old_status,source,notes
+https://www.puahfertility.org/about-us,https://www.puahfertility.org/about,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/about-us/bios,https://www.puahfertility.org/about/team,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/about.php,https://www.puahfertility.org/about,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/articles/,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/articles/?p=25,https://www.puahlibrary.org/article/what-is-infertility,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,
+https://www.puahfertility.org/articles/?p=39,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/?p=4,https://www.puahfertility.org/library,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,WordPress test post; generic library fallback.
+https://www.puahfertility.org/articles/?p=46,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/?p=55,https://www.puahlibrary.org/article/ivf-success-rates,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,
+https://www.puahfertility.org/articles/?p=57,https://www.puahlibrary.org/article/secondary-infertility,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,
+https://www.puahfertility.org/articles/?p=61,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,"Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/?p=7,https://www.puahfertility.org/library,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,WordPress test post; generic library fallback.
+https://www.puahfertility.org/articles/?p=74,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/?p=76,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,
+https://www.puahfertility.org/articles/?p=79,https://www.puahlibrary.org/article/what-is-ivf,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,
+https://www.puahfertility.org/articles/?p=81,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/?p=83,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,page,301,wayback-cdx + old sitemap.xml + old wp-json post ids,"Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/another-test-article/,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/another-test-article/search.php,https://www.puahfertility.org/library,redirect,page,404,wayback-cdx,WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/author/duvys/,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/author/duvys/search.php,https://www.puahfertility.org/library,redirect,page,404,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/author/puah/,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/author/puah/page/2/,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/author/puah/page/2/search.php,https://www.puahfertility.org/library,redirect,page,404,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/author/puah/search.php,https://www.puahfertility.org/library,redirect,page,404,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/category/fertility-guidance,https://www.puahlibrary.org/science-medical,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/abcs-of-infertility/,https://www.puahlibrary.org/article/what-is-infertility,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/abcs-of-infertility/search.php,https://www.puahlibrary.org/article/what-is-infertility,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/egg-donation/,https://www.puahlibrary.org/article/the-egg-donation-journey-from-a-z,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/egg-donation/search.php,https://www.puahlibrary.org/article/the-egg-donation-journey-from-a-z,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/endometriosis-and-infertility/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,200,wayback-cdx,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/category/fertility-guidance/endometriosis-and-infertility/search.php,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,404,wayback-cdx,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/category/fertility-guidance/endometriosis/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,200,wayback-cdx,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/category/fertility-guidance/endometriosis/search.php,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,404,wayback-cdx,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/category/fertility-guidance/in-vitro-fertilization-ivf/,https://www.puahlibrary.org/article/what-is-ivf,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/in-vitro-fertilization-ivf/search.php,https://www.puahlibrary.org/article/what-is-ivf,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/intrauterine-insemination-iui/,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/intrauterine-insemination-iui/search.php,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/ovulation-testing-fertility-guidance/,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,page,200,wayback-cdx,"Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/category/fertility-guidance/ovulation-testing-fertility-guidance/search.php,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,page,404,wayback-cdx,"Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/category/fertility-guidance/search.php,https://www.puahlibrary.org/science-medical,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/secondary-infertility/,https://www.puahlibrary.org/article/secondary-infertility,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/secondary-infertility/search.php,https://www.puahlibrary.org/article/secondary-infertility,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/understanding-ivf-success-rates/,https://www.puahlibrary.org/article/ivf-success-rates,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/fertility-guidance/understanding-ivf-success-rates/search.php,https://www.puahlibrary.org/article/ivf-success-rates,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/genetics-awareness/,https://www.puahlibrary.org/science-medical,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/genetics-awareness/preimplantation-genetic-diagnosis-pgd/,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,200,wayback-cdx,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/category/genetics-awareness/preimplantation-genetic-diagnosis-pgd/search.php,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,404,wayback-cdx,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/category/genetics-awareness/recurrent-pregnancy-loss-and-pgd/,https://www.puahlibrary.org/article/recurrent-pregnancy-loss-medical-overview,redirect,page,200,wayback-cdx,Old RPL subcategory archive.
+https://www.puahfertility.org/articles/category/genetics-awareness/recurrent-pregnancy-loss-and-pgd/search.php,https://www.puahlibrary.org/article/recurrent-pregnancy-loss-medical-overview,redirect,page,404,wayback-cdx,Old RPL subcategory archive.
+https://www.puahfertility.org/articles/category/genetics-awareness/search.php,https://www.puahlibrary.org/science-medical,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/medical-conditions/,https://www.puahlibrary.org/science-medical,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/medical-conditions/recurrent-pregnancy-loss-medical-conditions/,https://www.puahlibrary.org/article/recurrent-pregnancy-loss-medical-overview,redirect,page,200,wayback-cdx,Old RPL subcategory archive.
+https://www.puahfertility.org/articles/category/medical-conditions/recurrent-pregnancy-loss-medical-conditions/search.php,https://www.puahlibrary.org/article/recurrent-pregnancy-loss-medical-overview,redirect,page,404,wayback-cdx,Old RPL subcategory archive.
+https://www.puahfertility.org/articles/category/medical-conditions/search.php,https://www.puahlibrary.org/science-medical,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/mens-health,https://www.puahlibrary.org/science-medical,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/articles/category/mens-health/ivf-failure-is-sperm-quality-to-blame/,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,page,200,wayback-cdx,"Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/category/mens-health/ivf-failure-is-sperm-quality-to-blame/search.php,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,page,404,wayback-cdx,"Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/category/mens-health/mens-health-basic-myths-facts/,https://www.puahlibrary.org/article/male-factor-infertility,redirect,page,200,wayback-cdx,"Old ""Men's health: basic myths & facts"" subcategory."
+https://www.puahfertility.org/articles/category/mens-health/mens-health-basic-myths-facts/search.php,https://www.puahlibrary.org/article/male-factor-infertility,redirect,page,404,wayback-cdx,"Old ""Men's health: basic myths & facts"" subcategory."
+https://www.puahfertility.org/articles/category/mens-health/search.php,https://www.puahlibrary.org/science-medical,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/research/,https://www.puahlibrary.org/science-medical,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/research/search.php,https://www.puahlibrary.org/science-medical,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/category/womens-health/,https://www.puahlibrary.org/science-medical,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/category/womens-health/ovulation-testing/,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,page,200,wayback-cdx,"Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/category/womens-health/ovulation-testing/search.php,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,page,404,wayback-cdx,"Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/category/womens-health/search.php,https://www.puahlibrary.org/science-medical,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/endometriosis-and-infertility/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,200,wayback-cdx,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/endometriosis-and-infertility/search.php,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,404,wayback-cdx,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/how-preimplantation-genetic-testing-has-revolutionized-the-treatment-of-patients-with-recurrent-pregnancy-loss/,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,200,wayback-cdx,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/how-preimplantation-genetic-testing-has-revolutionized-the-treatment-of-patients-with-recurrent-pregnancy-loss/search.php,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,404,wayback-cdx,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/in-vitro-fertilization-ivf/,https://www.puahlibrary.org/article/what-is-ivf,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/in-vitro-fertilization-ivf/search.php,https://www.puahlibrary.org/article/what-is-ivf,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/intrauterine-insemination/,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/intrauterine-insemination/search.php,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/introduction-to-infertility/,https://www.puahlibrary.org/article/what-is-infertility,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/introduction-to-infertility/search.php,https://www.puahlibrary.org/article/what-is-infertility,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/ivf-failure-is-sperm-quality-to-blame/,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,page,200,wayback-cdx,"Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/ivf-failure-is-sperm-quality-to-blame/search.php,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,page,404,wayback-cdx,"Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/ovulation-testing/,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,page,200,wayback-cdx,"Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/ovulation-testing/search.php,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,page,404,wayback-cdx,"Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/page/2/,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/page/2/search.php,https://www.puahfertility.org/library,redirect,page,404,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/preimplantation-genetic-diagnosis-pgd/,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,200,wayback-cdx,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/preimplantation-genetic-diagnosis-pgd/14,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,301,wayback-cdx,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/preimplantation-genetic-diagnosis-pgd/search.php,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,404,wayback-cdx,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/preimplantation-genetic-diagnosis-pgd/where,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,page,404,wayback-cdx,"PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/search.php,https://www.puahfertility.org/library,redirect,page,404,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/secondary-infertility/,https://www.puahlibrary.org/article/secondary-infertility,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/secondary-infertility/search.php,https://www.puahlibrary.org/article/secondary-infertility,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/test-article/,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/test-article/search.php,https://www.puahfertility.org/library,redirect,page,404,wayback-cdx,WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/articles/understanding-endometriosis/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,200,wayback-cdx,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/understanding-endometriosis/search.php,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,page,404,wayback-cdx,Two old endometriosis articles merge into one.
+https://www.puahfertility.org/articles/understanding-ivf-success-rates/,https://www.puahlibrary.org/article/ivf-success-rates,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/understanding-ivf-success-rates/search.php,https://www.puahlibrary.org/article/ivf-success-rates,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/articles/wp-includes,https://www.puahfertility.org/library,redirect,page,301,wayback-cdx,No matching puahlibrary article; generic library fallback.
+https://www.puahfertility.org/ask-rabbi,https://www.puahfertility.org/services/ask-the-rabbi,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/ask-rabbi.php,https://www.puahfertility.org/services/ask-the-rabbi,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/ask-rabbi_listing,https://www.puahfertility.org/services/ask-the-rabbi,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/bios.php,https://www.puahfertility.org/about/team,redirect,page,404,wayback-cdx,
+https://www.puahfertility.org/board,https://www.puahfertility.org/about/medical-council,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/board.php,https://www.puahfertility.org/about/medical-council,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/contact.php,https://www.puahfertility.org/contact,redirect,page,-,wayback-cdx,
+https://www.puahfertility.org/contactpi,https://www.puahfertility.org/contact,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/contactpi.php,https://www.puahfertility.org/contact,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/contactpi.php?dept=free-consultation,https://www.puahfertility.org/contact,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/counseling,https://www.puahfertility.org/services/guidance,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/covid-guidelines,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,"Unsure: 2020 COVID page, no equivalent; sent to library."
+https://www.puahfertility.org/Donate,https://www.puahfertility.org/give,redirect,page,301,wayback-cdx,Capital-D variant seen with backlinks.
+https://www.puahfertility.org/donate.php,https://www.puahfertility.org/give,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/donate?utm_source=ywn&utm_campaign=72hours&utm_medium=article&utm_content=,https://www.puahfertility.org/give,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/eCard_pesach,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/eCards,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/eCards.php,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/endorsements,https://www.puahfertility.org/about/endorsements,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/endorsements.php,https://www.puahfertility.org/about/endorsements,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/event///,https://www.puahfertility.org/get-involved,redirect,page,404,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/10408/dreams-come-true/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13299/emotional-support-group-navigating-social-expectations-in-your-fertility-journey/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13300/building-our-nation/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13301/nurturing-the-soul/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13302/support-group-the-emotional-experience-of-egg-freezing/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13303/emotional-support-group-women-undergoing-fertility-treatments-iui-ivf/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13304/tu-b39av-white-party/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13305/paint-night-in-boca-raton/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13306/fertility-awareness-young-israel-hollywood/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13308/unexpected-journeys-exploring-male-infertility/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13312/nodal-redefining-the-surrogacy-experience/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13314/brooklyn-chinese-auction-/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13315/supporting-the-miracle-of-life-los-angeles/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13316/egg-freezing-virtual-presentation-series/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13316/preserve-your-future-egg-freezing-webinar-series/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13317/stronger-together-nurturing-emotional-well-being-on-the-fertility-journey/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13318/healthier-empowered-you/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13319/hope-starts-here/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13321/healthier-empowered-you/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13322/fertility-basics--halacha/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13323/night-at-the-net/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13324/women39s-health-and-halacha-conference/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13325/full-disclosure-an-intimate-conversation-nothing-off-limits/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13326/understanding-perimenopause-and-beyond/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13327/a-halacha-shiur-for-men-the-halachic-status-of-abnormal-uterine-bleeding/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13328/learn-with-puah/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13329/understanding-birth-control-practical-medical-and-halachic-insights/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13330/the-halachic-status-of-motherhood-in-cases-of-uterine-transplants/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13331/guiding-your-community-the-15-most-common-fertility-questions-for-rabbanim/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13332/mashgichot-meet-up/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13333/a-glance-at-fertility--halacha/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13334/night-on-the-green/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13335/honoring-our-mikvah-attendance/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13336/private-questions-proper-guidance/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13339/nurtured--empowered-you/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13340/asifas-rabbinim/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13341/nurtured--empowered-you/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13342/breaking-barriers-in-fertility-care/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13343/protecting-tomorrow-preserving-your-fertility/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13349/night-at-the-net-fl/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/13351/behind-the-baby/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1450/rabbinic-training---los-angeles/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1451/shovavim-series/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1453/puah-at-aish-kodesh-/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1455/puah-at-lander-college-for-men/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1458/flatbush-chinese-auction/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1459/cooking-with-tantrums---cooking-demo-/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1461/science--sushi/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1463/fertility--taharas-hamishpacha-/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1465/women39s-health-night/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1466/evening-of-awareness-for-kallah-teachers-and-rebbitzens/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1468/chinese-auction-and-fresh-market-/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1469/an-evening-of-select-wines-and-charcuterie/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1470/tefilot-tour-at-kivrei-tzaddikim/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1472/the-yom-tov-of-fruits---yom-iyun-and-chizuk/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1474/purim-supporting-a-friend-through-infertility/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1479/webinar-fertility-treatments--covid-19/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1480/puah-webinar---mikvah-tranquil-or-troubled-waters/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1481/puah-webinar---mikvah-tranquil-or-troubled-waters/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1482/puah-virtual-summit/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1484/shovavim-series/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1486/faith--fertility/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1487/vaccine-questions/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/1489/support-puah-by-the-pool/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/4748/mr/,https://www.puahfertility.org/get-involved,redirect,page,-,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/4756/mr/,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/4760/mr/,https://www.puahfertility.org/get-involved,redirect,page,-,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/4765/mr/,https://www.puahfertility.org/get-involved,redirect,page,-,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/5815/mr/,https://www.puahfertility.org/get-involved,redirect,page,-,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event/5819/mr/,https://www.puahfertility.org/get-involved,redirect,page,-,wayback-cdx,Past event; events no longer have their own pages.
+https://www.puahfertility.org/event_detail.php?event=63,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/events,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/events.php,https://www.puahfertility.org/get-involved,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/faq,https://www.puahfertility.org/services,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/faq.php,https://www.puahfertility.org/services,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/faqs,https://www.puahfertility.org/services,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/home,https://www.puahfertility.org/,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/index.php,https://www.puahfertility.org/,redirect,page,301,wayback-cdx,
+https://www.puahfertility.org/ourfamily,https://www.puahfertility.org/give,redirect,page,301,wayback-cdx,Old site sent this to an external charityextra.com campaign (2026); now the Give page.
+https://www.puahfertility.org/photos.php,https://www.puahfertility.org/about,redirect,page,200,wayback-cdx,"Unsure: old photo gallery, no gallery on the new site."
+https://www.puahfertility.org/purchase,https://www.puahfertility.org/books,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/purchase.php,https://www.puahfertility.org/books,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/search.php,https://www.puahfertility.org/,redirect,page,200,wayback-cdx,No search results page on the new site; home page has search.
+https://www.puahfertility.org/service/education,https://www.puahfertility.org/pillars/education,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/service/fertility-treatment-assistance,https://www.puahfertility.org/services/financial-assistance,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/service/fertility-treatment-assistance?service=financial-assistance,https://www.puahfertility.org/services/financial-assistance,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/service/financial-assistance,https://www.puahfertility.org/services/financial-assistance,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/service/financial-assistance?service=fertility-treatment-assistance,https://www.puahfertility.org/services/financial-assistance,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/service/guidance-and-support,https://www.puahfertility.org/services/guidance,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/service/lab-supervision,https://www.puahfertility.org/services/lab-supervision,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/service/lab-supervision%29%5B%5D%28https://www.koltorah.org/halachah/is-hashgacha-required-for-ivf-part-one-by-rabbi-chaim-jachter%29%5Cn%5CnOn,https://www.puahfertility.org/services,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/service/lab-supervision%5C,https://www.puahfertility.org/services,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/service/puahline,https://www.puahfertility.org/services/ask-the-rabbi,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/staff,https://www.puahfertility.org/about/team,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/staff.php,https://www.puahfertility.org/about/team,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/story,https://www.puahfertility.org/about/story,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/story.php,https://www.puahfertility.org/about/story,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/testimonials,https://www.puahfertility.org/about/stories,redirect,page,200,wayback-cdx + old sitemap.xml,
+https://www.puahfertility.org/testimonials.php,https://www.puahfertility.org/about/stories,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/vaccine,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,"Unsure: 2020-21 vaccine Q&A page, no equivalent; sent to library."
+https://www.puahfertility.org/video_player.php?channel=1590038,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/video_player.php?channel=1594755,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/video_player.php?channel=1594759,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/video_player.php?channel=1594761,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/video_player.php?channel=1594765,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/video_player2.php?channel=1594765,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/videos.php,https://www.puahfertility.org/library,redirect,page,,inferred (.php variant of an old page),Not in the archive; added because the old site served both /x and /x.php.
+https://www.puahfertility.org/videos/381073837,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381075466,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381155234,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381320132,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381321170,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381321812,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381420245,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381420630,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381421063,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381511488,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381511934,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381514139,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381639577,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381640652,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381641560,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381642963,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381644679,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381645335,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381647200,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381647524,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381648012,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381648964,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381649581,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381650905,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/381671970,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/411026835,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/411027209,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/411027556,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/411027787,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/411028104,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/411028471,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/411028675,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/415291866,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/420809654,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/425578872,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/433955762,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/452115320,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/496257892,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/497111517,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/497260694,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/509788850,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/510230593,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/511161818,https://www.puahfertility.org/library,redirect,page,-,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925420293,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925433855,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925436522,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925442465,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925468031,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925470164,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925473082,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925475282,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925484795,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/925503368,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos/946261522,https://www.puahfertility.org/library,redirect,page,500,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/videos?c=1594765,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/vimeo_player.php,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/vimeo_player.php?channel=1590038,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/vimeo_player.php?channel=1594755,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/vimeo_player.php?channel=1594759,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/vimeo_player.php?channel=1594761,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/vimeo_player.php?channel=1594765,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/vimeo_player.php?channel=1670384,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/vimeo_player2.php?channel=1594765,https://www.puahfertility.org/library,redirect,page,200,wayback-cdx,Old Vimeo video page.
+https://www.puahfertility.org/VirtualSummit,https://www.puahfertility.org/get-involved,redirect,page,301,wayback-cdx,2020 virtual summit event; 404 on old site by 2026.
+https://www.puahfertility.org/volunteer,https://www.puahfertility.org/get-involved/volunteer,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/volunteer.php,https://www.puahfertility.org/get-involved/volunteer,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/ways-to-donate,https://www.puahfertility.org/give,redirect,page,200,wayback-cdx,
+https://www.puahfertility.org/articles/another-test-article/embed/,https://www.puahfertility.org/library,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/another-test-article/feed/,https://www.puahfertility.org/library,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/another-test-article/Scripts/responsive-nav.js,https://www.puahfertility.org/library,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/author/duvys/feed/,https://www.puahfertility.org/library,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/author/duvys/Scripts/responsive-nav.js,https://www.puahfertility.org/library,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/author/puah/feed/,https://www.puahfertility.org/library,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/author/puah/page/2/Scripts/responsive-nav.js,https://www.puahfertility.org/library,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/author/puah/Scripts/responsive-nav.js,https://www.puahfertility.org/library,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/category/fertility-guidance/abcs-of-infertility/feed/,https://www.puahlibrary.org/article/what-is-infertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/abcs-of-infertility/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/what-is-infertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/egg-donation/feed/,https://www.puahlibrary.org/article/the-egg-donation-journey-from-a-z,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/egg-donation/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/the-egg-donation-journey-from-a-z,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/endometriosis-and-infertility/feed/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/category/fertility-guidance/endometriosis-and-infertility/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/category/fertility-guidance/endometriosis/feed/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/category/fertility-guidance/endometriosis/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/category/fertility-guidance/feed/,https://www.puahlibrary.org/science-medical,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/images/logo.jpg,https://www.puahlibrary.org/science-medical,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/images/logo_sm.jpg%20;w=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/images/logo_sm.jpg%20;w=200&h=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/in-vitro-fertilization-ivf/feed/,https://www.puahlibrary.org/article/what-is-ivf,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/in-vitro-fertilization-ivf/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/what-is-ivf,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/intrauterine-insemination-iui/feed/,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/intrauterine-insemination-iui/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/ovulation-testing-fertility-guidance/feed/,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/category/fertility-guidance/ovulation-testing-fertility-guidance/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/category/fertility-guidance/Scripts/responsive-nav.js,https://www.puahlibrary.org/science-medical,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/secondary-infertility/feed/,https://www.puahlibrary.org/article/secondary-infertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/secondary-infertility/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/secondary-infertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/understanding-ivf-success-rates/feed/,https://www.puahlibrary.org/article/ivf-success-rates,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/fertility-guidance/understanding-ivf-success-rates/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/ivf-success-rates,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/genetics-awareness/feed/,https://www.puahlibrary.org/science-medical,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/genetics-awareness/images/logo.jpg,https://www.puahlibrary.org/science-medical,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/genetics-awareness/images/logo_sm.jpg%20;w=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/genetics-awareness/images/logo_sm.jpg%20;w=200&h=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/genetics-awareness/preimplantation-genetic-diagnosis-pgd/feed/,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/category/genetics-awareness/preimplantation-genetic-diagnosis-pgd/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/category/genetics-awareness/recurrent-pregnancy-loss-and-pgd/feed/,https://www.puahlibrary.org/article/recurrent-pregnancy-loss-medical-overview,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Old RPL subcategory archive."
+https://www.puahfertility.org/articles/category/genetics-awareness/recurrent-pregnancy-loss-and-pgd/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/recurrent-pregnancy-loss-medical-overview,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Old RPL subcategory archive."
+https://www.puahfertility.org/articles/category/genetics-awareness/Scripts/responsive-nav.js,https://www.puahlibrary.org/science-medical,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/medical-conditions/feed/,https://www.puahlibrary.org/science-medical,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/medical-conditions/images/logo.jpg,https://www.puahlibrary.org/science-medical,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/medical-conditions/images/logo_sm.jpg%20;w=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/medical-conditions/images/logo_sm.jpg%20;w=200&h=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/medical-conditions/recurrent-pregnancy-loss-medical-conditions/feed/,https://www.puahlibrary.org/article/recurrent-pregnancy-loss-medical-overview,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Old RPL subcategory archive."
+https://www.puahfertility.org/articles/category/medical-conditions/recurrent-pregnancy-loss-medical-conditions/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/recurrent-pregnancy-loss-medical-overview,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Old RPL subcategory archive."
+https://www.puahfertility.org/articles/category/medical-conditions/Scripts/responsive-nav.js,https://www.puahlibrary.org/science-medical,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/mens-health/feed/,https://www.puahlibrary.org/science-medical,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/mens-health/images/logo.jpg,https://www.puahlibrary.org/science-medical,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/mens-health/images/logo_sm.jpg%20;w=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/mens-health/images/logo_sm.jpg%20;w=200&h=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/mens-health/ivf-failure-is-sperm-quality-to-blame/feed/,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/category/mens-health/ivf-failure-is-sperm-quality-to-blame/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/category/mens-health/mens-health-basic-myths-facts/feed/,https://www.puahlibrary.org/article/male-factor-infertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Old ""Men's health: basic myths & facts"" subcategory."
+https://www.puahfertility.org/articles/category/mens-health/mens-health-basic-myths-facts/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/male-factor-infertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Old ""Men's health: basic myths & facts"" subcategory."
+https://www.puahfertility.org/articles/category/mens-health/Scripts/responsive-nav.js,https://www.puahlibrary.org/science-medical,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/research/feed/,https://www.puahlibrary.org/science-medical,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/research/images/logo.jpg,https://www.puahlibrary.org/science-medical,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/research/images/logo_sm.jpg%20;w=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/research/images/logo_sm.jpg%20;w=200&h=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/research/Scripts/responsive-nav.js,https://www.puahlibrary.org/science-medical,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/womens-health/feed/,https://www.puahlibrary.org/science-medical,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/womens-health/images/logo.jpg,https://www.puahlibrary.org/science-medical,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/womens-health/images/logo_sm.jpg%20;w=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/womens-health/images/logo_sm.jpg%20;w=200&h=200,https://www.puahlibrary.org/science-medical,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/category/womens-health/ovulation-testing/feed/,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/category/womens-health/ovulation-testing/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/category/womens-health/Scripts/responsive-nav.js,https://www.puahlibrary.org/science-medical,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/comments/feed/,https://www.puahfertility.org/library,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/endometriosis-and-infertility/embed/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/endometriosis-and-infertility/feed/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/endometriosis-and-infertility/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/feed/,https://www.puahfertility.org/library,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/how-preimplantation-genetic-testing-has-revolutionized-the-treatment-of-patients-with-recurrent-pregnancy-loss/embed/,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/how-preimplantation-genetic-testing-has-revolutionized-the-treatment-of-patients-with-recurrent-pregnancy-loss/feed/,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/how-preimplantation-genetic-testing-has-revolutionized-the-treatment-of-patients-with-recurrent-pregnancy-loss/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/images/logo.jpg,https://www.puahfertility.org/library,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/images/logo_sm.jpg%20;w=200,https://www.puahfertility.org/library,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/images/logo_sm.jpg%20;w=200&h=200,https://www.puahfertility.org/library,redirect,junk,404,wayback-cdx,"Scanner/injection probe, not a real page. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/in-vitro-fertilization-ivf/embed/,https://www.puahlibrary.org/article/what-is-ivf,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/in-vitro-fertilization-ivf/feed/,https://www.puahlibrary.org/article/what-is-ivf,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/in-vitro-fertilization-ivf/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/what-is-ivf,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/intrauterine-insemination/embed/,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/intrauterine-insemination/feed/,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/intrauterine-insemination/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/what-is-intrauterine-insemination-iui,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/introduction-to-infertility/embed/,https://www.puahlibrary.org/article/what-is-infertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/introduction-to-infertility/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/what-is-infertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/ivf-failure-is-sperm-quality-to-blame/embed/,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/ivf-failure-is-sperm-quality-to-blame/feed/,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/ivf-failure-is-sperm-quality-to-blame/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/why-sperm-health-is-the-missing-conversation-in-fertility,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Unsure: old ""IVF Failure: Is Sperm Quality to Blame?""; sperm-dna-fragmentation is the other option."
+https://www.puahfertility.org/articles/ovulation-testing/embed/,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/ovulation-testing/feed/,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/ovulation-testing/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/hormones-and-ovulation-explained,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Unsure: old ""Ovulation Testing"" article; no ovulation-testing article on puahlibrary, closest match."
+https://www.puahfertility.org/articles/page/2/Scripts/responsive-nav.js,https://www.puahfertility.org/library,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/preimplantation-genetic-diagnosis-pgd/14/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/preimplantation-genetic-diagnosis-pgd/embed/,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/preimplantation-genetic-diagnosis-pgd/feed/,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/preimplantation-genetic-diagnosis-pgd/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/understanding-preimplantation-genetic-testing-pgt,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. PGD/PGT article; for the ""PGT and recurrent pregnancy loss"" piece, recurrent-pregnancy-loss-medical-overview is the other option."
+https://www.puahfertility.org/articles/Scripts/responsive-nav.js,https://www.puahfertility.org/library,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/secondary-infertility/embed/,https://www.puahlibrary.org/article/secondary-infertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/secondary-infertility/feed/,https://www.puahlibrary.org/article/secondary-infertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/secondary-infertility/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/secondary-infertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/test-article/embed/,https://www.puahfertility.org/library,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/test-article/feed/,https://www.puahfertility.org/library,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/test-article/Scripts/responsive-nav.js,https://www.puahfertility.org/library,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. WordPress test post; generic library fallback. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/understanding-endometriosis/embed/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/understanding-endometriosis/feed/,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/understanding-endometriosis/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/endometriosis-and-fertility,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. Two old endometriosis articles merge into one."
+https://www.puahfertility.org/articles/understanding-ivf-success-rates/embed/,https://www.puahlibrary.org/article/ivf-success-rates,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/understanding-ivf-success-rates/feed/,https://www.puahlibrary.org/article/ivf-success-rates,redirect,feed,200,wayback-cdx,"Feed/embed endpoint. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/understanding-ivf-success-rates/Scripts/responsive-nav.js,https://www.puahlibrary.org/article/ivf-success-rates,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless."
+https://www.puahfertility.org/articles/wp-admin,https://www.puahfertility.org/library,redirect,admin,301,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-admin/images/w-logo-blue.png,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-admin/images/wordpress-logo.svg,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-admin/images/wordpress-logo.svg?ver=20131107,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+"https://www.puahfertility.org/articles/wp-admin/load-styles.php?c=1&dir=ltr&load%5B%5D=dashicons,buttons,forms,l10n,login&ver=4.7.25",https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/cache,https://www.puahfertility.org/library,redirect,asset,404,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/plugins,https://www.puahfertility.org/library,redirect,asset,301,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/plugins/duvys-basic/login-logo.png,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes,https://www.puahfertility.org/library,redirect,asset,301,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/css/ie.css?ver=20131205,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/genericons/font/genericons-regular-webfont.eot,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/genericons/font/genericons-regular-webfont.svg,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/genericons/font/genericons-regular-webfont.ttf,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/genericons/genericons.css,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/genericons/genericons.css?ver=3.0.2,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/images/pattern-dark.svg,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/js/html5.js,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/style.css,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/style.css?ver=4.7.18,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/style.css?ver=4.7.19,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/style.css?ver=4.7.26,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/style.css?ver=4.7.27,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/style.css?ver=4.7.28,https://www.puahfertility.org/library,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/themes/puah/style.css?ver=4.7.29,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-content/uploads/2014/02/article1_t.jpg,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/css/wp-embed-template-ie.min.css?ver=4.7.29,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/fonts/dashicons.svg,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/images/wlw/wp-comments.png,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/images/wlw/wp-icon.png,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/images/wlw/wp-watermark.png,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/js,https://www.puahfertility.org/library,redirect,asset,301,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/js/jquery/jquery-migrate.min.js,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/js/jquery/jquery.js,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/js/jquery/jquery.js?ver=1.12.4,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/js/wp-emoji-release.min.js?ver=4.7.27,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/js/wp-emoji-release.min.js?ver=4.7.28,https://www.puahfertility.org/library,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/js/wp-emoji-release.min.js?ver=4.7.29,https://www.puahfertility.org/library,redirect,asset,-,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-includes/wlwmanifest.xml,https://www.puahfertility.org/library,redirect,asset,200,wayback-cdx,"Asset file (image/css/js/font); not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed,https://www.puahfertility.org/library,redirect,admin,400,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fanother-test-article%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fanother-test-article%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fendometriosis-and-infertility%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fendometriosis-and-infertility%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fhow-preimplantation-genetic-testing-has-revolutionized-the-treatment-of-patients-with-recurrent-pregnancy-loss%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fhow-preimplantation-genetic-testing-has-revolutionized-the-treatment-of-patients-with-recurrent-pregnancy-loss%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fin-vitro-fertilization-ivf%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fin-vitro-fertilization-ivf%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fintrauterine-insemination%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fintrauterine-insemination%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fintroduction-to-infertility%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fintroduction-to-infertility%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fivf-failure-is-sperm-quality-to-blame%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fivf-failure-is-sperm-quality-to-blame%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fovulation-testing%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fovulation-testing%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fpreimplantation-genetic-diagnosis-pgd%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fpreimplantation-genetic-diagnosis-pgd%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fsecondary-infertility%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fsecondary-infertility%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Ftest-article%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Ftest-article%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Funderstanding-endometriosis%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Funderstanding-endometriosis%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Funderstanding-ivf-success-rates%2F,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Funderstanding-ivf-success-rates%2F&format=xml,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/oembed/oembed/1.0,https://www.puahfertility.org/library,redirect,admin,404,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/page-templates/contributors.php,https://www.puahfertility.org/library,redirect,admin,404,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/page-templates/full-width.php,https://www.puahfertility.org/library,redirect,admin,404,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/categories,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/comments,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/media,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/pages,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/posts,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/statuses,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/tags,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/taxonomies,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/types,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-json/wp/v2/users,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-login.php,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/wp-login.php?redirect_to=https%3A%2F%2Fwww.puahfertility.org%2Farticles%2Fwp-admin%2F&reauth=1,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/xmlrpc.php,https://www.puahfertility.org/library,redirect,admin,405,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/xmlrpc.php?rsd,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/articles/xmlrpc.php?rsd=,https://www.puahfertility.org/library,redirect,admin,200,wayback-cdx,"Admin/API endpoint; not redirected. Caught by a wildcard rule, harmless. No matching puahlibrary article; generic library fallback."
+https://www.puahfertility.org/,,same-url,page,404,wayback-cdx + old sitemap.xml,Same URL exists on the new site.
+https://www.puahfertility.org/?utm_medium=referral&utm_source=idealist,,same-url,page,200,wayback-cdx + old sitemap.xml,Same URL exists on the new site.
+https://www.puahfertility.org/about,,same-url,page,200,wayback-cdx,Same URL exists on the new site.
+https://www.puahfertility.org/contact,,same-url,page,301,wayback-cdx,Same URL exists on the new site.
+https://www.puahfertility.org/%5Cn%5Cn%E2%9C%AC,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/-1,,none,page,-,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/1,,none,page,-,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/2012-events/404-press-release-12th-annual-conference,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/7ZVWAKcC,,none,page,-,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/_,,none,page,404,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/a,,none,page,404,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/and,,none,page,404,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/challah/351-challahbracha,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/component/content/article/395-12th-annual-puah-conference,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/component/content/article/403-press-release-12th-annual-conference,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/conference-registration,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/contactpo.php,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/dedication.php,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/eesmUll7,,none,page,-,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/jewish-recipes,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/one-hundred-k-raffle,,none,page,404,wayback-cdx,Already 404/500 on the old site when archived; no content to send it to.
+https://www.puahfertility.org/privacy-policy,,none,page,-,wayback-cdx,Archived only as a duplicate capture; the new site has no privacy page. Add a rule if one is created.
+https://www.puahfertility.org/r2vz06OV,,none,page,-,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/yvNkyHj1,,none,page,-,wayback-cdx,"Random probe path, not a real page."
+https://www.puahfertility.org/!(()&&!%7C*%7C*%7C,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/$%7B10000211+10000442%7D,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/$%7B9999693+9999627%7D,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/$%7B@print(md5(acunetix_wvs_security_test))%7D,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/$(nslookup%20dns.ce./013405.276-10173.276.75912./1.bxss.me),,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/$(nslookup%20dns.ce./013405.276-10178.276.75912./1.bxss.me),,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/%22https://us02web.zoom.us/j/88549530802?pwd=anp3Z2tZSlhUNXo0RElnb3piTE41Zz09%22,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/%22mailto:Events@puahfertility.org%22,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/%5E(,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/&nslookup%20dns.ce./013405.276-10174.276.75912./1.bxss.me&'/,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/&nslookup%20dns.ce./013405.276-10179.276.75912./1.bxss.me&'/,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/'%7C%7CUTL_INADDR.get_host_address('dns.'%7C%7C'sqli.013405.276-10842.276.75912.1.bxss'%7C%7C'.me')%7C%7C',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/'%7C%7CUTL_INADDR.get_host_address('dns.'%7C%7C'sqli.013405.276-10850.276.75912.1.bxss'%7C%7C'.me')%7C%7C',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/'+response.write(9193686*9760245)+',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/'+response.write(9770743*9264636)+',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/';print(md5(acunetix_wvs_security_test));$a=',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/(select(0)from(select(sleep(10)))v)/*'+(select(0)from(select(sleep(10)))v)+',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/(select(0)from(select(sleep(18)))v)/*'+(select(0)from(select(sleep(18)))v)+',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/),,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))),,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1%20OR%202+213-213-1=0+0+0+1,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1%20OR%202+440-440-1=0+0+0+1%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1%20OR%202+670-670-1=0+0+0+1%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1%20OR%202+84-84-1=0+0+0+1,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1'%20OR%202+301-301-1=0+0+0+1%20or%20'0oPfGH1d'=',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1'%20OR%202+363-363-1=0+0+0+1%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1'%20OR%202+662-662-1=0+0+0+1%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1'%20OR%202+775-775-1=0+0+0+1%20or%20'S7pPLXe5'=',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1));select%20pg_sleep(15);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1));select%20pg_sleep(6);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1);%20waitfor%20delay%20'0:0:10'%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1);%20waitfor%20delay%20'0:0:18'%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1);select%20pg_sleep(15);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1);select%20pg_sleep(6);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1;%20waitfor%20delay%20'0:0:10'%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1;%20waitfor%20delay%20'0:0:18'%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1;select%20pg_sleep(15);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/-1;select%20pg_sleep(6);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/.well-known/ai-plugin.json,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/.well-known/assetlinks.json,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/.well-known/dnt-policy.txt,,none,admin,301,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/.well-known/gpc.json,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/.well-known/nodeinfo,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/.well-known/openid-configuration,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/.well-known/security.txt,,none,admin,301,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/.well-known/trust.txt,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/1%0abcc:013405.276-10545.276.75912.1@bxss.me,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1%0abcc:013405.276-10550.276.75912.1@bxss.me,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1%20waitfor%20delay%20'0:0:10'%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1%20waitfor%20delay%20'0:0:18'%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1%3C/script%3E%3Csvg/onload='+/,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1%7C%7CUTL_INADDR.get_host_address('dns.'%7C%7C'sqli.013405.276-10841.276.75912.1.bxss'%7C%7C'.me'),,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1%7C%7CUTL_INADDR.get_host_address('dns.'%7C%7C'sqli.013405.276-10849.276.75912.1.bxss'%7C%7C'.me'),,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1'%3E,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1';copy%20(select%20'')%20to%20program%20'nslookup%20dns.sqli./013405.276-10844.276.75912./1.bxss.me,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1';copy%20(select%20'')%20to%20program%20'nslookup%20dns.sqli./013405.276-10854.276.75912./1.bxss.me,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/12345',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1;copy%20(select%20'')%20to%20program%20'nslookup%20dns.sqli./013405.276-10843.276.75912./1.bxss.me',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/1;copy%20(select%20'')%20to%20program%20'nslookup%20dns.sqli./013405.276-10851.276.75912./1.bxss.me',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/2r1iwuZZ');select%20pg_sleep(6);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/404.php,,none,system,200,wayback-cdx,Served by the new site or not needed.
+https://www.puahfertility.org/433',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/66',,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/;print(md5(acunetix_wvs_security_test));,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/admin/,,none,admin,302,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/admin/inc/logo.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/admin/login.php,,none,admin,200,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/ads.txt,,none,system,404,wayback-cdx,Served by the new site or not needed.
+https://www.puahfertility.org/AlRB2GW6';select%20pg_sleep(6);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/app-ads.txt,,none,system,404,wayback-cdx,Served by the new site or not needed.
+https://www.puahfertility.org/apple-touch-icon.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/atom.xml,,none,feed,404,wayback-cdx,Feed/embed endpoint.
+https://www.puahfertility.org/chxSMjzZ');select%20pg_sleep(15);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/favicon-16x16.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/favicon-32x32.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/favicon.ico,,none,asset,301,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/feed.xml,,none,feed,404,wayback-cdx,Feed/embed endpoint.
+https://www.puahfertility.org/feed/,,none,feed,404,wayback-cdx,Feed/embed endpoint.
+https://www.puahfertility.org/feeds/all.atom.xml,,none,feed,404,wayback-cdx,Feed/embed endpoint.
+https://www.puahfertility.org/fonts/arnopr14.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr14.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr14.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr14.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr16.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr16.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr16.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr16.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr18.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr18.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr18.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr18.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr28.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr28.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr28.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopr28.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopro0.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopro0.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopro0.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/arnopro0.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/bebasneue.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/bebasneue.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/bebasneue.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/bebasneue.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothambold0.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothambold0.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothambold0.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothambold0.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothambook.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothambook.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothambook.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothambook.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothamlight_0.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothamlight_0.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothamlight_0.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothamlight_0.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothammedium0.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothammedium0.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothammedium0.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/gothammedium0.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/herabigregular.eot,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/herabigregular.svg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/herabigregular.ttf,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/fonts/herabigregular.woff,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/gtm.js,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/gWDnroMF'));select%20pg_sleep(12);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+"https://www.puahfertility.org/if(now()=sysdate(),sleep(10),0)/*'XOR(if(now()=sysdate(),sleep(10),0))OR'",,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+"https://www.puahfertility.org/if(now()=sysdate(),sleep(12),0)/*'XOR(if(now()=sysdate(),sleep(12),0))OR'",,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/about_education.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/about_financial-assistance.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/about_guidance-and-support.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/about_lab-supervision.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/about_lab-supervisionhttpswwwkoltorahorghalachahis-hashgacha-required-for-ivf-part-one-by-rabbi-chaim-jachternnOn.jpg,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/about_pic.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/about_puahline.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/banner-help.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-barchama.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-benozer.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-chudnoff.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-copperman.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-dahan.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-feinman.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-flisser.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-forman.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-glassner.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-goldschlag.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-goldstein.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-grazi.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-grunfeld.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-jachter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-klein.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-lebowitz-aryeh.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-lebowitz-avi.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-levine.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-librach.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-lieman.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-Mor.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-neustadt.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-oelbaum.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-pressner.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-rosenwaks.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-sandler.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-schlegel.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-scott.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-segelman.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-treiser.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-turek.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-turkaspa.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-Werthman.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-williams.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-willig.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/board-zlevine.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/contact.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/,,none,asset,403,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/!(()&&!%7C*%7C*%7C,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/$%7B9999406+10000261%7D,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/$%7B9999552+10000210%7D,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/$%7B@print(md5(acunetix_wvs_security_test))%7D,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/$(nslookup%20dns.ce./013405.276-10125.276.75912./1.bxss.me),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/$(nslookup%20dns.ce./013405.276-10129.276.75912./1.bxss.me),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/%5E(,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/&nslookup%20dns.ce./013405.276-10128.276.75912./1.bxss.me&'/,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/&nslookup%20dns.ce./013405.276-10130.276.75912./1.bxss.me&'/,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/'%7C%7CUTL_INADDR.get_host_address('dns.'%7C%7C'sqli.013405.276-10706.276.75912.1.bxss'%7C%7C'.me')%7C%7C',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/'%7C%7CUTL_INADDR.get_host_address('dns.'%7C%7C'sqli.013405.276-10720.276.75912.1.bxss'%7C%7C'.me')%7C%7C',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/'+response.write(9520511*9218982)+',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/'+response.write(9990307*9907084)+',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/';print(md5(acunetix_wvs_security_test));$a=',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/(select(0)from(select(sleep(18)))v)/*'+(select(0)from(select(sleep(18)))v)+',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/(select(0)from(select(sleep(5)))v)/*'+(select(0)from(select(sleep(5)))v)+',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/-1%20OR%202+105-105-1=0+0+0+1%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1%20OR%202+183-183-1=0+0+0+1,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1%20OR%202+222-222-1=0+0+0+1,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1%20OR%202+983-983-1=0+0+0+1%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1'%20OR%202+129-129-1=0+0+0+1%20or%20'SnXt67kr'=',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1'%20OR%202+199-199-1=0+0+0+1%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1'%20OR%202+338-338-1=0+0+0+1%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1'%20OR%202+570-570-1=0+0+0+1%20or%20'CULqPYDs'=',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1));select%20pg_sleep(10);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1));select%20pg_sleep(6);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1);%20waitfor%20delay%20'0:0:18'%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1);%20waitfor%20delay%20'0:0:5'%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1);select%20pg_sleep(10);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1);select%20pg_sleep(6);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1;%20waitfor%20delay%20'0:0:18'%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1;%20waitfor%20delay%20'0:0:5'%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1;select%20pg_sleep(10);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/-1;select%20pg_sleep(6);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db//www.vulnweb.com,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1%0abcc:013405.276-10494.276.75912.1@bxss.me,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1%0abcc:013405.276-10496.276.75912.1@bxss.me,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1%20waitfor%20delay%20'0:0:18'%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1%20waitfor%20delay%20'0:0:5'%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1%7C%7CUTL_INADDR.get_host_address('dns.'%7C%7C'sqli.013405.276-10705.276.75912.1.bxss'%7C%7C'.me'),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1%7C%7CUTL_INADDR.get_host_address('dns.'%7C%7C'sqli.013405.276-10717.276.75912.1.bxss'%7C%7C'.me'),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1'%3E,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1';copy%20(select%20'')%20to%20program%20'nslookup%20dns.sqli./013405.276-10714.276.75912./1.bxss.me,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1';copy%20(select%20'')%20to%20program%20'nslookup%20dns.sqli./013405.276-10724.276.75912./1.bxss.me,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1103-asif.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1163-Puah-Purim-Infographic-3-3-20-FINAL-01.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/12345',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1281-WhatsApp-Image-2025-05-24-at-02.22.20.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1310-WhatsApp-Image-2026-10-15-at-9.56.08-AM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1337-home_banner-raffle.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1529-WhatsApp-Image-2025-11-21-at-05.57.29-1.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1611-PuahCares-flyer-7-13-20.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1621-WhatsApp-Image-2019-02-28-at-11.28.46-PM.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1636-WhatsApp-Image-2026-04-22-at-1.32.33-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1743-WhatsApp-Image-2025-11-21-at-05.58.04-1.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1744-PHOTO-2019-05-21-13-11-02.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1779-8306535d-dd9d-4bd8-a767-25bf542a6510.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/1;copy%20(select%20'')%20to%20program%20'nslookup%20dns.sqli./013405.276-10711.276.75912./1.bxss.me',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/1;copy%20(select%20'')%20to%20program%20'nslookup%20dns.sqli./013405.276-10722.276.75912./1.bxss.me',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/20,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2053-PUAH-Pickleball-FL-2026-web-banner.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2081-WhatsApp-Image-2025-11-12-at-02.06.55.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2116-WhatsApp-Image-2025-11-21-at-01.03.33.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2173-image001.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2198-Thumbnail-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2447-IMG-20190319-WA0029.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2501-WhatsApp-Image-2025-11-21-at-01.03.17.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2775-Image.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2810-PUAH-SHOVAVIM-SERIES-1.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2918-pedal-4-puah.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/2963-PUAH-Night-at-the-Net-main-ad-FL.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3017-WhatsApp-Image-2025-11-21-at-01.03.18.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3089-PUAHLINE-ad.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3226-_nurtured-empowered-you2.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3304-PHOTO-2019-08-30-11-28-23.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3390-WhatsApp-Image-2025-11-21-at-03.08.08.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3627-5TJT-puah-unseen2.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3630-WhatsApp-Image-2024-03-01-at-12.43.06-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3905-WhatsApp-Image-2026-04-20-at-2.53.33-PM-3.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3978-asrm-image.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/3ncK9xir';select%20pg_sleep(10);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/4006-WhatsApp-Image-2025-11-21-at-05.57.14.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4078-nurtured-empowered-you.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/410',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/4141-WhatsApp-Image-2025-05-12-at-17.47.32.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4231-Screen-Shot-2019-02-13-at-3.02.42-PM.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4327-ecard-card_pesach1_large.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4357-Image.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4425-WhatsApp-Image-2025-11-13-at-04.06.35.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4432-PUAH-Continued-Rabbinic-Education-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/444',,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/4458-WhatsApp-Image-2025-11-21-at-05.57.04-1.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4493-WhatsApp-Image-2025-11-21-at-01.03.43.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4521-WhatsApp-Image-2025-11-21-at-01.03.34.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4618-WhatsApp-Image-2025-11-21-at-03.08.09.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4638-education-classes-shovavim--chazak-torah-anytime-1-page-001.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4660-Puah-Webinar_Updated-5.2.20.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4833-WhatsApp-Image-2025-05-24-at-02.22.23.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4888-WhatsApp-Image-2021-02-08-at-4.31.11-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4897-WhatsApp-Image-2025-11-21-at-01.16.57.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/4PDVcgU9,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5009-WhatsApp-Image-2026-01-22-at-01.46.17.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5029-eblast-flyer-version.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5088-WhatsApp-Image-2020-05-28-at-3.36.30-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5108-WhatsApp-Image-2026-04-20-at-2.53.34-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5117-puah-hotline-11221.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5261-WhatsApp-Image-2026-04-20-at-2.53.33-PM-1.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5273-Science-and-Sushi.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5484-Puah-Purim-Infographic-3-3-20-FINAL-01.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5500-Thumbnail-2.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5706-WhatsApp-Image-2025-11-21-at-05.57.04.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5773-PUAH-WEBINAR---VACCINE-1-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5783-WhatsApp-Image-2026-04-20-at-2.53.33-PM-2.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5787-Untitled-document-16-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5788-WhatsApp-Image-2022-02-15-at-11.28.43-AM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5897-PUAH-SHOVAVIM-SERIES-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/5987-WhatsApp-Image-2019-04-29-at-3.27.04-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6029-WhatsApp-Image-2025-11-21-at-05.57.14-1.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6045-boca-pascal-cooking-demo-flyer-2-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6138-Frame-1-2.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6354-PUAH-website-banner-BRS.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6374-Untitled-document-23-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6420-Puah-Flyer.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6546-WhatsApp-Image-2020-05-28-at-3.36.30-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6555-WhatsApp-Image-2019-03-07-at-2.50.06-PM.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6678-Private-questions-krohn.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6702-WhatsApp-Image-2026-01-22-at-01.46.18.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6756-Puah-Flyer.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/6977-WhatsApp-Image-2024-11-26-at-12.24.24.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7014-WhatsApp-Image-2025-05-12-at-17.47.21.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7066-Untitled-document-18-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7085-Rabbi-Elan-Segelman-Rabbinic-Director-of-PUAH-USA.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7383-feb-9-shiur.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7552-WhatsApp-Image-2025-04-22-at-18.51.17.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7656-8306535d-dd9d-4bd8-a767-25bf542a6510.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7671-PuahCares-flyer-7-13-20.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7759-Puah-WHHC-web-images-2.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7830-Honoring-Our-Mikvah-Attendants.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7832-WhatsApp-Image-2022-02-15-at-11.28.43-AM.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7840-Protecting-Tommorow.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7857-WhatsApp-Image-2025-04-22-at-18.51.07.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7869-puah_hotline5.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7963-PHOTO-2019-08-30-11-28-23.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7980-Science-and-Sushi.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/7exPg2S8');select%20pg_sleep(10);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/8187-WhatsApp-Image-2025-11-21-at-05.58.04-2.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/8281-WhatsApp-Image-2019-03-07-at-2.50.06-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/8417-PUAH-website-banner-RT.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/8518-education-classes-shovavim--chazak-torah-anytime-1-page-001.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/8745-WhatsApp-Image-2020-05-14-at-8.25.00-AM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9027-TEFILOT-TOUR-1-1.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9043-Untitled-document-23-1.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9064-Puah-WHHC-web-images.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9095-Private-questions-krohn-2.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9109-WhatsApp-Image-2025-11-21-at-05.58.03.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9114-image001.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9175-WhatsApp-Image-2021-02-08-at-4.31.11-PM.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9401-WhatsApp-Image-2024-11-26-at-12.24.24.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9428-WhatsApp-Image-2025-09-16-at-22.30.40.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9437-Daily-giving-banner.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9484-WhatsApp-Image-2025-11-21-at-05.58.04.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9542-WhatsApp-Image-2025-11-21-at-05.57.29.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9579-feb-9-shiur.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9590-WhatsApp-Image-2019-04-29-at-3.27.04-PM.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9678-WhatsApp-Image-2020-05-28-at-3.36.30-PM.jpeg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9732-WhatsApp-Image-2019-02-28-at-11.28.46-PM.jpeg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/9809-TEFILOT-TOUR-1-1.jpg,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/;print(md5(acunetix_wvs_security_test));,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/e1YOzXCc';select%20pg_sleep(6);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/FIarxKZT';%20waitfor%20delay%20'0:0:6'%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/http://hitTn2D2ZIu85.bxss.me/,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/http://hityngZyAcoKt.bxss.me/,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/http://some-inexistent-website.acu/some_inexistent_file_with_long_name%3F.jpg,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/Http://testasp.vulnweb.com/t/fit.txt,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/http://testasp.vulnweb.com/t/fit.txt%3F.jpg,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/http://testasp.vulnweb.com/t/xss.html?%00.jpg,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/hv8yJzLG'));select%20pg_sleep(15);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+"https://www.puahfertility.org/images/db/if(now()=sysdate(),sleep(18),0)/*'XOR(if(now()=sysdate(),sleep(18),0))OR'",,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+"https://www.puahfertility.org/images/db/if(now()=sysdate(),sleep(5),0)/*'XOR(if(now()=sysdate(),sleep(5),0))OR'",,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/Nyv5kCnk,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/QUTWO0oq'));select%20pg_sleep(18);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/response.write(9520511*9218982),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/response.write(9990307*9907084),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/Sb0hNALN';%20waitfor%20delay%20'0:0:10'%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/Sbq6pnae,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/db/set%7Cset&set,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/testasp.vulnweb.com,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/to@example.com%3E%0d%0abcc:013405.276-10495.276.75912.1@bxss.me,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/to@example.com%3E%0d%0abcc:013405.276-10498.276.75912.1@bxss.me,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/uHoXMLA1');select%20pg_sleep(12);%20--,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/db/zOelnZzA,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/diagnosis-and-treatment-on-shabbat.pdf,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/ecard-card_bunny_large.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/ecard-card_family_large.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/ecard-card_purplemask_large.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/ecard-card_wine_large.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-belsky.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-belsky_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-cohen.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-cohen_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-david-lau.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-david-lau_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-eliyahu.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-eliyahu_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-farkash.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-feinstein.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-goldberg-shechter_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-goldberg.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-gross.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-kadurri_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-kaminetsky.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-kaminetsky_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-lau.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-lau_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-messas_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-oelbaum.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-oelbaum_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-shachter_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-skeverer.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-skverer-rebbe.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-sternbuch.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-willig.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-yitzchak-yosef.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-yitzchak-yosef_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-yosef_letter.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-zinner.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/endorsements-zoom.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/faq_a.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/halacha-and-pgd-challenges.pdf,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home-dreams.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home-global.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_banner-raffle.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_click-here.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_consultation.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_consultation.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_dailygiving.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_events1_t.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_experts.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_guidancec.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_icon1.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_icon2.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_icon3.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_supervision.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_testimonial.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/home_webinar-vaccine.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/logo.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/logo.png,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/logo_sm.jpg%20;w=200,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/logo_sm.jpg%20;w=200&h=200,,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/images/nav.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/ovulation-and-ovulation-testing.pdf,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/photos.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/popup-causematch26.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/popup-chanukah24.jpg?v=2,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/popup-chanukah25.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/popup-rh25.jpg?v=2,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/popup-yk24.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/quote.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/rabbi_pic.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_bogopulsky_t.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_burstein_t.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_email.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_gemal.jpg,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_krohn_t.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_lewis_t.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_mayerfeld.jpg,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_phone.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_schwartz.jpg,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_segelman_t.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_wasserstein.jpg,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_wasserstien.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/staff_weitzman_t.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/stats_background.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/stories/P-Brochure-3-6-09.pdf,,none,asset,404,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/submit.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/testimonials_pic.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/tishrei-popup.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/vaccine-banner.gif,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/volunteer_pic.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/ways-ira.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/ways-stock.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/images/ways_pic.jpg,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/index.xml,,none,feed,404,wayback-cdx,Feed/embed endpoint.
+https://www.puahfertility.org/jewish-recipes),,none,junk,404,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/JnIuwFkd';%20waitfor%20delay%20'0:0:15'%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/mobile.css,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/obmGxzwA';%20waitfor%20delay%20'0:0:6'%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/oembed/1.0,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/Q0jiedum';select%20pg_sleep(15);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/reset-min.css,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/response.write(9193686*9760245),,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/response.write(9770743*9264636),,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/robots.txt,,none,system,404,wayback-cdx,Served by the new site or not needed.
+https://www.puahfertility.org/Scripts/jquery.countTo.js,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/Scripts/jquery.dropdownPlain.js,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/Scripts/jquery.expander.js,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/Scripts/jquery.placeholder.min.js,,none,asset,-,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/Scripts/responsive-nav.js,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/Scripts/responsiveslides.min.js,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/set%7Cset&set,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/site.webmanifest,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/sitemap.xml,,none,system,200,wayback-cdx,Served by the new site or not needed.
+https://www.puahfertility.org/style.css,,none,asset,200,wayback-cdx,Asset file (image/css/js/font); not redirected.
+https://www.puahfertility.org/testasp.vulnweb.com,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/to@example.com%3E%0d%0abcc:013405.276-10548.276.75912.1@bxss.me,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/to@example.com%3E%0d%0abcc:013405.276-10552.276.75912.1@bxss.me,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/wp/v2,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/categories,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/comments,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/media,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/pages,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/posts,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/settings,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/statuses,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/tags,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/taxonomies,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/types,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/users,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/wp/v2/users/me,,none,admin,404,wayback-cdx,Admin/API endpoint; not redirected.
+https://www.puahfertility.org/www.vulnweb.com,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
+https://www.puahfertility.org/yB8Izjtf'));select%20pg_sleep(5);%20--,,none,junk,-,wayback-cdx,"Scanner/injection probe, not a real page."
