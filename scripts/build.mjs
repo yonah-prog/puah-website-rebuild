@@ -53,6 +53,8 @@ export const ROUTES = {
   'topic-loss': '/topics/pregnancy-loss',
   'topic-genetics': '/topics/genetic-testing',
   'topic-preserve': '/topics/fertility-preservation',
+  'topic-ivf-judaism': '/topics/ivf-in-judaism',
+  'topic-egg-donation': '/topics/egg-donation',
   'style-guide': '/style-guide',
 };
 // Old in-page ids that now live elsewhere: id -> [page, section]
@@ -67,6 +69,7 @@ const NAMES = {
   'about-endorsements': 'Rabbinic Endorsements', 'about-testimonials': 'Stories & Testimonials', 'contact': 'Contact Us',
   'give': 'Ways to Give', 'resources': 'Digital Resource Library', 'svc-shabbos': 'Shabbos Blood Draws & Injections', 'svc-ask-answers': 'Ask the Rabbi: Answered Questions',
   'topic-ttc': 'Trying to Conceive', 'topic-preserve': 'Egg Freezing & Fertility Preservation',
+  'topic-ivf-judaism': 'Is IVF Allowed in Judaism?', 'topic-egg-donation': 'Egg Donation & Halacha',
 };
 
 const decode = (t) => t

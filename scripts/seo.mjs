@@ -68,8 +68,8 @@ export const META = {
     description: 'PUAH arranges at-home blood draws and injection help on Shabbos and Yom Tov, so fertility treatment stays on schedule. Fully subsidized by PUAH.',
   },
   'svc-financial': {
-    title: 'IVF & Fertility Treatment Financial Assistance | PUAH',
-    description: 'Help paying for fertility treatment: grants, interest-free loans, community fundraising and a preferred provider network for Jewish couples. Apply here.',
+    title: 'Jewish IVF Grants & Fertility Financial Assistance | PUAH',
+    description: 'Help paying for IVF: fertility grants, interest-free loans, FundMe campaigns and discounted clinics and medication for Jewish couples. Apply confidentially.',
   },
   'pillars': {
     title: 'Three Pillars Campaign for Jewish Fertility | PUAH',
@@ -143,6 +143,14 @@ export const META = {
     title: 'Genetic Testing, PGT & Carrier Screening | PUAH',
     description: 'Carrier screening, PGT or a result you don\'t understand? PUAH helps with the medical and halachic questions genetic testing raises. Free and confidential.',
   },
+  'topic-ivf-judaism': {
+    title: 'Is IVF Allowed in Judaism? IVF & Halacha Explained | PUAH',
+    description: "Is IVF permitted in Jewish law? PUAH's rabbis explain what halacha says about IVF, lab supervision and sperm collection, with links to in-depth articles.",
+  },
+  'topic-egg-donation': {
+    title: 'Egg Donation in Halacha: Jewish Law & Donor Eggs | PUAH',
+    description: "Egg donation raises questions of motherhood and Jewish status. PUAH explains the halachic issues, Jewish and non-Jewish donors, and guides each couple.",
+  },
   'topic-preserve': {
     title: 'Egg Freezing & Fertility Preservation in Halacha | PUAH',
     description: 'Thinking about egg freezing, or facing chemotherapy? PUAH guides you on fertility preservation and the halachic questions, before treatment starts.',
@@ -155,7 +163,7 @@ export const OG_IMAGES = {
   'topic-spotting': '/img/puahline-rabbi.jpg', 'topic-male': '/img/male-fertility.jpg', 'topic-loss': '/img/pregnancy-loss.jpg',
   'topic-genetics': '/img/genetic-testing.jpg', 'topic-preserve': '/img/egg-freezing.jpg', 'svc-lab': '/img/mashgicha-lab.jpg',
   'svc-financial': '/img/paying-for-treatment.jpg', 'svc-guidance': '/img/photos/couple-2.jpg', 'about-team': '/img/team.jpg',
-  'svc-ask': '/img/puahline-rabbi.jpg', 'svc-ask-answers': '/img/puahline-rabbi.jpg',
+  'svc-ask': '/img/puahline-rabbi.jpg', 'topic-ivf-judaism': '/img/rabbanim.jpg', 'topic-egg-donation': '/img/photos/couple-3.jpg', 'svc-ask-answers': '/img/puahline-rabbi.jpg',
 };
 
 // Breadcrumb parents for second-level pages.
