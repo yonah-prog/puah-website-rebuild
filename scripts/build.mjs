@@ -55,6 +55,14 @@ export const ROUTES = {
   'topic-preserve': '/topics/fertility-preservation',
   'topic-ivf-judaism': '/topics/ivf-in-judaism',
   'topic-egg-donation': '/topics/egg-donation',
+  'rabbi-menachem-burstein': '/about/team/rabbi-menachem-burstein',
+  'rabbi-elan-segelman': '/about/team/rabbi-elan-segelman',
+  'rabbi-eliezer-krohn': '/about/team/rabbi-eliezer-krohn',
+  'rabbi-dovid-bogopulsky': '/about/team/rabbi-dovid-bogopulsky',
+  'rabbi-meir-gavriel-elbaz': '/about/team/rabbi-meir-gavriel-elbaz',
+  'rabbi-yoni-danzger': '/about/team/rabbi-yoni-danzger',
+  'rabbi-gideon-weitzman': '/about/team/rabbi-gideon-weitzman',
+  'rabbi-elchanan-lewis': '/about/team/rabbi-elchanan-lewis',
   'style-guide': '/style-guide',
 };
 // Old in-page ids that now live elsewhere: id -> [page, section]
@@ -69,6 +77,14 @@ const NAMES = {
   'about-endorsements': 'Rabbinic Endorsements', 'about-testimonials': 'Stories & Testimonials', 'contact': 'Contact Us',
   'give': 'Ways to Give', 'resources': 'Digital Resource Library', 'svc-shabbos': 'Shabbos Blood Draws & Injections', 'svc-ask-answers': 'Ask the Rabbi: Answered Questions',
   'topic-ttc': 'Trying to Conceive', 'topic-preserve': 'Egg Freezing & Fertility Preservation',
+  'rabbi-menachem-burstein': 'Rabbi Menachem Burstein',
+  'rabbi-elan-segelman': 'Rabbi Elan Segelman',
+  'rabbi-eliezer-krohn': 'Rabbi Eliezer Krohn',
+  'rabbi-dovid-bogopulsky': 'Rabbi Dovid Bogopulsky',
+  'rabbi-meir-gavriel-elbaz': 'Rabbi Meir Gavriel Elbaz',
+  'rabbi-yoni-danzger': 'Rabbi Yoni Danzger',
+  'rabbi-gideon-weitzman': 'Rabbi Gideon Weitzman',
+  'rabbi-elchanan-lewis': 'Rabbi Elchanan Lewis',
   'topic-ivf-judaism': 'Is IVF Allowed in Judaism?', 'topic-egg-donation': 'Egg Donation & Halacha',
 };
 

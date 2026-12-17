@@ -647,6 +647,9 @@
 
   /* ---- topic pages ---- */
   .v2 .topic-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
+  .v2 .src-note{border-left:4px solid var(--teal,#2a7f7a);background:rgba(42,127,122,.07);padding:16px 20px;border-radius:10px;margin-top:18px;line-height:1.6;}.v2 .src-card .tag{white-space:normal;}
+  .v2 .byline{font-size:14px;color:var(--muted,#5b6b78);padding:6px 0 0;}.v2 .byline .link{cursor:pointer;}
+  .v2 .rabbi-hero{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:center;}.v2 .rabbi-portrait{width:200px;height:200px;border-radius:50%;overflow:hidden;box-shadow:0 18px 40px rgba(16,40,58,.14);}.v2 .rabbi-portrait img{width:100%;height:100%;object-fit:cover;display:block;}.v2 a.team-name{color:inherit;text-decoration:none;cursor:pointer;}.v2 a.team-name:hover{text-decoration:underline;}@media(max-width:700px){.v2 .rabbi-hero{grid-template-columns:1fr;gap:20px;}.v2 .rabbi-portrait{width:140px;height:140px;}}
   .v2 .topic-img{position:relative;border-radius:18px;overflow:hidden;min-height:340px;box-shadow:0 18px 40px rgba(16,40,58,.14);}
   .v2 .topic-help{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch;}
   .v2 .topic-help > div:first-child{background:#fff;border-radius:18px;padding:34px;display:flex;flex-direction:column;justify-content:flex-end;}
@@ -795,6 +798,9 @@
           <a onclick="go('resources')">Digital Library<small>160+ reviewed articles</small></a>
           <a onclick="go('books')">Purchase Books<small>PUAH publications</small></a>
           <a onclick="go('dictionary')">Fertility Dictionary<small>Every term, in plain English</small></a>
+          <a onclick="go('topic-ivf-judaism')">Is IVF Allowed in Judaism?<small>What halacha says about IVF</small></a>
+          <a onclick="go('topic-egg-donation')">Egg Donation &amp; Halacha<small>Motherhood, donors &amp; Jewish status</small></a>
+          <a onclick="go('svc-ask-answers')">Answered Questions<small>44 questions answered by PUAH's rabbis</small></a>
         </div></div>
       </div>
     </nav>
@@ -878,6 +884,8 @@
         <button class="rpill" data-topic="loss" onclick="routeTo(this)">Pregnancy loss</button>
         <button class="rpill" data-topic="genetics" onclick="routeTo(this)">Genetic testing</button>
         <button class="rpill" data-topic="preserve" onclick="routeTo(this)">Egg freezing &amp; preservation</button>
+        <button class="rpill" data-topic="ivfhalacha" onclick="routeTo(this)">Is IVF allowed in Judaism?</button>
+        <button class="rpill" data-topic="eggdonation" onclick="routeTo(this)">Egg donation</button>
         <button class="rpill" data-topic="cost" onclick="routeTo(this)">Paying for treatment</button>
       </div>
       <div class="v2-rpanels">
@@ -891,6 +899,8 @@
         <div class="rpanel" data-topic="loss"><div class="v2-rp-photo"><img src="img/pregnancy-loss.jpg" alt="" loading="lazy"></div><div class="v2-rp-text"><h3>After a pregnancy loss</h3><p>Loss is painful and often carried in silence. Our counselors offer emotional support, help you understand what evaluation may be worthwhile, and answer the halachic questions that can follow.</p></div><div class="v2-rp-act"><a class="rp-main" onclick="go('topic-loss')">About pregnancy loss <i>→</i></a><a onclick="go('svc-guidance')">Guidance &amp; emotional support <i>→</i></a><a onclick="go('svc-ask')">Ask the Rabbi <i>→</i></a><a class="v2-btn" onclick="go('contact')">Speak to someone</a></div></div>
         <div class="rpanel" data-topic="genetics"><div class="v2-rp-photo"><img src="img/genetic-testing.jpg" alt="" loading="lazy"></div><div class="v2-rp-text"><h3>Genetic testing</h3><p>Carrier screening, PGT, a result you don't understand: genetics raises medical and halachic questions at the same time. We help you understand your options and connect you with genetic counseling.</p></div><div class="v2-rp-act"><a class="rp-main" onclick="go('topic-genetics')">About genetic testing <i>→</i></a><a onclick="go('svc-guidance')">Guidance &amp; Support <i>→</i></a><a onclick="go('svc-lab')">Supervision for genetic testing <i>→</i></a><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a></div></div>
         <div class="rpanel" data-topic="preserve"><div class="v2-rp-photo"><img src="img/egg-freezing.jpg" alt="" loading="lazy"></div><div class="v2-rp-text"><h3>Egg freezing &amp; fertility preservation</h3><p>Whether you're planning ahead or facing medical treatment such as chemotherapy, preserving fertility has real medical and halachic dimensions. It's a conversation worth having before, not after.</p></div><div class="v2-rp-act"><a class="rp-main" onclick="go('topic-preserve')">About egg freezing &amp; preservation <i>→</i></a><a onclick="go('svc-guidance')">Guidance &amp; Support <i>→</i></a><a onclick="go('svc-lab')">Lab Supervision <i>→</i></a><a onclick="go('svc-financial')">Interest-free loans <i>→</i></a><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a></div></div>
+        <div class="rpanel" data-topic="ivfhalacha"><div class="v2-rp-photo"><img src="img/rabbanim.jpg" alt="" loading="lazy"></div><div class="v2-rp-text"><h3>Is IVF allowed in Judaism?</h3><p>For most couples, yes. Leading poskim permit IVF so a couple can fulfill the mitzvah of having children, when it is done in line with halacha and with proper lab supervision. The details matter, and PUAH's rabbis help with yours.</p></div><div class="v2-rp-act"><a class="rp-main" onclick="go('topic-ivf-judaism')">About IVF in Jewish law <i>→</i></a><a onclick="go('svc-ask')">Ask the Rabbi <i>→</i></a><a onclick="go('svc-lab')">Lab Supervision <i>→</i></a><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a></div></div>
+        <div class="rpanel" data-topic="eggdonation"><div class="v2-rp-photo"><img src="img/photos/couple-3.jpg" alt="" loading="lazy"></div><div class="v2-rp-text"><h3>Egg donation</h3><p>When a woman's own eggs are unlikely to lead to a pregnancy, egg donation can open a door. It also raises deep halachic questions about motherhood and the child's Jewish status, so speak with PUAH before choosing a donor.</p></div><div class="v2-rp-act"><a class="rp-main" onclick="go('topic-egg-donation')">About egg donation &amp; halacha <i>→</i></a><a onclick="go('svc-guidance')">Guidance &amp; Support <i>→</i></a><a onclick="go('svc-lab')">Lab Supervision <i>→</i></a><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a></div></div>
         <div class="rpanel" data-topic="cost"><div class="v2-rp-photo"><img src="img/paying-for-treatment.jpg" alt="" loading="lazy"></div><div class="v2-rp-text"><h3>Paying for treatment</h3><p>Treatment is expensive, and cost shouldn't decide whether a family gets help. PUAH offers grants, interest-free loans, family fundraising campaigns, and discounted rates through our preferred network. Everything is kept strictly confidential.</p></div><div class="v2-rp-act"><a class="rp-main" onclick="go('svc-financial')">About paying for treatment <i>→</i></a><a class="v2-btn" onclick="go('svc-financial')">See your options</a></div></div>
       </div>
     </div>
@@ -1104,25 +1114,25 @@
     <div id="rabbi-menachem-burstein" class="card" style="margin-top:20px;"><div style="display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;">
       <div class="media avatar has-img" style="width:110px;height:110px;flex:0 0 auto;"><img src="img/team/burstein.jpg" alt="Rabbi Menachem Burstein" loading="lazy"></div>
       <div style="flex:1;min-width:260px;">
-        <h3 style="font-size:21px;margin-bottom:2px;">Rabbi Menachem Burstein</h3>
+        <h3 style="font-size:21px;margin-bottom:2px;"><a class="team-name" onclick="go('rabbi-menachem-burstein')">Rabbi Menachem Burstein</a></h3>
         <div class="tag">Founder &amp; Dean</div>
-        <p class="muted" style="margin-top:12px;">Born in Uruguay, Rabbi Burstein studied at Yeshivat Merkaz HaRav in Jerusalem and received ordination from the Chief Rabbinate of Israel. He developed close relationships with the leading poskim of the generation — including Rav Mordechai Eliyahu, Rav Ovadia Yosef, Rav Yosef Shalom Elyashiv, and Rav Shlomo Zalman Auerbach zt"l. At the request of his teacher, Rav Mordechai Eliyahu zt"l, he set out to find a halachic path for couples using new fertility treatments, and founded PUAH in 1980. He co-authored the multi-volume <em>Sefer PUAH</em> with Rabbi Gavriel Goldman and the <em>Shu"t PUAH</em> responsa with Rabbi Aryeh Katz, alongside many other seforim and articles on fertility and Halacha. His guiding conviction: no couple should go without children because of halacha.</p>
+        <p class="muted" style="margin-top:12px;">Born in Uruguay, Rabbi Burstein studied at Yeshivat Merkaz HaRav in Jerusalem and received ordination from the Chief Rabbinate of Israel. He developed close relationships with the leading poskim of the generation — including Rav Mordechai Eliyahu, Rav Ovadia Yosef, Rav Yosef Shalom Elyashiv, and Rav Shlomo Zalman Auerbach zt"l. At the request of his teacher, Rav Mordechai Eliyahu zt"l, he set out to find a halachic path for couples using new fertility treatments, and founded PUAH in 1980. He co-authored the multi-volume <em>Sefer PUAH</em> with Rabbi Gavriel Goldman and the <em>Shu"t PUAH</em> responsa with Rabbi Aryeh Katz, alongside many other seforim and articles on fertility and Halacha. His guiding conviction: no couple should go without children because of halacha.</p><a class="link" style="font-size:14px;" onclick="go('rabbi-menachem-burstein')">Full profile →</a>
       </div>
     </div></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <span class="eyebrow">Rabbinical Counselors — USA</span><h2>Guidance across America</h2>
     <div class="grid g3" style="margin-top:24px;">
-      <div id="rabbi-elan-segelman" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/segelman.jpg" alt="Rabbi Elan Segelman" loading="lazy"></div><h3 style="font-size:19px;">Rabbi Elan Segelman</h3><div class="tag">Rabbinic Director — USA</div><p class="muted" style="margin-top:12px;">Rabbinic Director for PUAH in America and Rabbi of the Young Israel of Hancock Park, Los Angeles. Before moving west in 2021 he was the founding rav of Kehilas Torah Temimah in Queens. He leads PUAH&rsquo;s work on the West Coast and trains and mentors PUAH&rsquo;s rabbinic advisors.</p></div>
-      <div id="rabbi-eliezer-krohn" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/krohn.jpg" alt="Rabbi Eliezer Krohn" loading="lazy"></div><h3 style="font-size:19px;">Rabbi Eliezer Krohn</h3><div class="tag">Rabbinic Advisor — USA</div><p class="muted" style="margin-top:12px;">A sought-after posek, lecturer, and mohel who received semicha from Beis Medrash Gavoha of Lakewood. He trained with PUAH&rsquo;s rabbanim in Jerusalem and now guides couples through the halachic and medical questions of treatment, working with physicians and leading poskim. More than a thousand of his halacha shiurim are available online.</p></div>
-      <div id="rabbi-dovid-bogopulsky" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/bogopulsky.jpg" alt="Rabbi Dovid Bogopulsky" loading="lazy"></div><h3 style="font-size:19px;">Rabbi Dovid Bogopulsky</h3><div class="tag">Regional Director — Florida</div><p class="muted" style="margin-top:12px;">Assistant rabbi at the Boca Jewish Center and rebbe at the Yeshiva of South Florida. He leads PUAH&rsquo;s Florida branch, launched in 2026, supporting couples across South Florida.</p></div>
-      <div id="rabbi-meir-gavriel-elbaz" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/elbaz.jpg" alt="Rabbi Meir Gavriel Elbaz" loading="lazy"></div><h3 style="font-size:19px;">Rabbi Meir Gavriel Elbaz</h3><div class="tag">Rabbinic Advisor — USA</div><p class="muted" style="margin-top:12px;">Rabbi of Congregation Ohel Simcha in Queens and Sephardic Director at Lander College for Men. He heads the English division of Halacha Yomit and serves as Av Bet Din of Badatz Meorot Ha'Mishpat. Hundreds of his practical halacha classes are available on TorahAnytime and YU Torah.</p></div>
-      <div id="rabbi-yoni-danzger" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/danzger.jpg" alt="Rabbi Yoni Danzger" loading="lazy"></div><h3 style="font-size:19px;">Rabbi Yoni Danzger</h3><div class="tag">Regional Director — East Coast</div><p class="muted" style="margin-top:12px;">Rabbi of The Roslyn Synagogue in Roslyn Heights, NY, since 2021, succeeding its founding rabbi. Raised in Woodmere, he studied at Yeshivat Sha&rsquo;alvim, received semicha from RIETS and holds an M.A. in Social-Organizational Psychology from Teachers College, Columbia University.</p></div>
+      <div id="rabbi-elan-segelman" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/segelman.jpg" alt="Rabbi Elan Segelman" loading="lazy"></div><h3 style="font-size:19px;"><a class="team-name" onclick="go('rabbi-elan-segelman')">Rabbi Elan Segelman</a></h3><div class="tag">Rabbinic Director — USA</div><p class="muted" style="margin-top:12px;">Rabbinic Director for PUAH in America and Rabbi of the Young Israel of Hancock Park, Los Angeles. Before moving west in 2021 he was the founding rav of Kehilas Torah Temimah in Queens. He leads PUAH&rsquo;s work on the West Coast and trains and mentors PUAH&rsquo;s rabbinic advisors.</p><a class="link" style="font-size:14px;" onclick="go('rabbi-elan-segelman')">Full profile →</a></div>
+      <div id="rabbi-eliezer-krohn" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/krohn.jpg" alt="Rabbi Eliezer Krohn" loading="lazy"></div><h3 style="font-size:19px;"><a class="team-name" onclick="go('rabbi-eliezer-krohn')">Rabbi Eliezer Krohn</a></h3><div class="tag">Rabbinic Advisor — USA</div><p class="muted" style="margin-top:12px;">A sought-after posek, lecturer, and mohel who received semicha from Beis Medrash Gavoha of Lakewood. He trained with PUAH&rsquo;s rabbanim in Jerusalem and now guides couples through the halachic and medical questions of treatment, working with physicians and leading poskim. More than a thousand of his halacha shiurim are available online.</p><a class="link" style="font-size:14px;" onclick="go('rabbi-eliezer-krohn')">Full profile →</a></div>
+      <div id="rabbi-dovid-bogopulsky" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/bogopulsky.jpg" alt="Rabbi Dovid Bogopulsky" loading="lazy"></div><h3 style="font-size:19px;"><a class="team-name" onclick="go('rabbi-dovid-bogopulsky')">Rabbi Dovid Bogopulsky</a></h3><div class="tag">Regional Director — Florida</div><p class="muted" style="margin-top:12px;">Assistant rabbi at the Boca Jewish Center and rebbe at the Yeshiva of South Florida. He leads PUAH&rsquo;s Florida branch, launched in 2026, supporting couples across South Florida.</p><a class="link" style="font-size:14px;" onclick="go('rabbi-dovid-bogopulsky')">Full profile →</a></div>
+      <div id="rabbi-meir-gavriel-elbaz" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/elbaz.jpg" alt="Rabbi Meir Gavriel Elbaz" loading="lazy"></div><h3 style="font-size:19px;"><a class="team-name" onclick="go('rabbi-meir-gavriel-elbaz')">Rabbi Meir Gavriel Elbaz</a></h3><div class="tag">Rabbinic Advisor — USA</div><p class="muted" style="margin-top:12px;">Rabbi of Congregation Ohel Simcha in Queens and Sephardic Director at Lander College for Men. He heads the English division of Halacha Yomit and serves as Av Bet Din of Badatz Meorot Ha'Mishpat. Hundreds of his practical halacha classes are available on TorahAnytime and YU Torah.</p><a class="link" style="font-size:14px;" onclick="go('rabbi-meir-gavriel-elbaz')">Full profile →</a></div>
+      <div id="rabbi-yoni-danzger" class="card center"><div class="media avatar has-img" style="margin:0 auto 14px;"><img src="img/team/danzger.jpg" alt="Rabbi Yoni Danzger" loading="lazy"></div><h3 style="font-size:19px;"><a class="team-name" onclick="go('rabbi-yoni-danzger')">Rabbi Yoni Danzger</a></h3><div class="tag">Regional Director — East Coast</div><p class="muted" style="margin-top:12px;">Rabbi of The Roslyn Synagogue in Roslyn Heights, NY, since 2021, succeeding its founding rabbi. Raised in Woodmere, he studied at Yeshivat Sha&rsquo;alvim, received semicha from RIETS and holds an M.A. in Social-Organizational Psychology from Teachers College, Columbia University.</p><a class="link" style="font-size:14px;" onclick="go('rabbi-yoni-danzger')">Full profile →</a></div>
     </div>
     <span class="eyebrow" style="margin-top:40px;">Rabbinical Counselors — Israel</span><h2>Guidance from Israel</h2>
     <div class="grid g2" style="margin-top:24px;">
-      <div id="rabbi-gideon-weitzman" class="card"><div style="display:flex;gap:16px;align-items:center;"><div class="media avatar has-img" style="width:64px;height:64px;flex:0 0 auto;"><img src="img/team/weitzman.jpg" alt="Rabbi Gideon Weitzman" loading="lazy"></div><div><h3 style="font-size:19px;margin-bottom:2px;">Rabbi Gideon Weitzman</h3><div class="tag">Rabbinic Advisor</div></div></div><p class="muted" style="margin-top:12px;">Heads PUAH's English-speaking section in Israel and is rabbi of the Merkaz Modiin Synagogue. Born in Britain, he studied at Yeshivat Beit El, received semicha from the Chief Rabbinate of Israel, and was founding head of the Kansas City Community Kollel. His research on IVF, sperm extraction and genetic counseling has appeared in the <em>Journal of Genetic Counseling</em> and <em>Early Human Development</em>; he writes regularly for <em>Techumin</em>, has served as a visiting principal associate at Albert Einstein College of Medicine, and is the author of <em>His Words, Their Voices</em> and books on the thought of Rav Kook.</p></div>
-      <div id="rabbi-elchanan-lewis" class="card"><div style="display:flex;gap:16px;align-items:center;"><div class="media avatar has-img" style="width:64px;height:64px;flex:0 0 auto;"><img src="img/team/lewis.jpg" alt="Rabbi Elchanan Lewis" loading="lazy"></div><div><h3 style="font-size:19px;margin-bottom:2px;">Rabbi Elchanan Lewis</h3><div class="tag">Rabbinic Advisor — English Dept.</div></div></div><p class="muted" style="margin-top:12px;">Ordained by the Chief Rabbinate of Israel; rabbi of Congregation Tiferet Avot in Efrat and a longtime halachic responder.</p></div>
+      <div id="rabbi-gideon-weitzman" class="card"><div style="display:flex;gap:16px;align-items:center;"><div class="media avatar has-img" style="width:64px;height:64px;flex:0 0 auto;"><img src="img/team/weitzman.jpg" alt="Rabbi Gideon Weitzman" loading="lazy"></div><div><h3 style="font-size:19px;margin-bottom:2px;"><a class="team-name" onclick="go('rabbi-gideon-weitzman')">Rabbi Gideon Weitzman</a></h3><div class="tag">Rabbinic Advisor</div></div></div><p class="muted" style="margin-top:12px;">Heads PUAH's English-speaking section in Israel and is rabbi of the Merkaz Modiin Synagogue. Born in Britain, he studied at Yeshivat Beit El, received semicha from the Chief Rabbinate of Israel, and was founding head of the Kansas City Community Kollel. His research on IVF, sperm extraction and genetic counseling has appeared in the <em>Journal of Genetic Counseling</em> and <em>Early Human Development</em>; he writes regularly for <em>Techumin</em>, has served as a visiting principal associate at Albert Einstein College of Medicine, and is the author of <em>His Words, Their Voices</em> and books on the thought of Rav Kook.</p><a class="link" style="font-size:14px;" onclick="go('rabbi-gideon-weitzman')">Full profile →</a></div>
+      <div id="rabbi-elchanan-lewis" class="card"><div style="display:flex;gap:16px;align-items:center;"><div class="media avatar has-img" style="width:64px;height:64px;flex:0 0 auto;"><img src="img/team/lewis.jpg" alt="Rabbi Elchanan Lewis" loading="lazy"></div><div><h3 style="font-size:19px;margin-bottom:2px;"><a class="team-name" onclick="go('rabbi-elchanan-lewis')">Rabbi Elchanan Lewis</a></h3><div class="tag">Rabbinic Advisor — English Dept.</div></div></div><p class="muted" style="margin-top:12px;">Ordained by the Chief Rabbinate of Israel; rabbi of Congregation Tiferet Avot in Efrat and a longtime halachic responder.</p><a class="link" style="font-size:14px;" onclick="go('rabbi-elchanan-lewis')">Full profile →</a></div>
     </div>
   </div></section>
   <section><div class="wrap">
@@ -1452,6 +1462,7 @@
 <div class="page v2" id="page-svc-lab">
   <div class="stub-hero"><div class="wrap"><span class="eyebrow">Services · Lab Supervision</span><h1>Setting the standard for <em>lab supervision</em></h1><p class="lead" style="max-width:68ch;">PUAH was the first organization to offer hashgacha in fertility laboratories — and continues to set the protocols in labs around the world.</p><div style="margin-top:18px;"><a class="btn solid" onclick="document.getElementById('request-supervision').scrollIntoView({behavior:'smooth'})">Request a supervisor</a> <a class="btn ghost" href="tel:6468091407">646-809-1407</a></div></div></div>
   <div class="breadcrumb"><div class="wrap">Home / Services / Lab Supervision</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-elan-segelman')">Rabbi Elan Segelman</a> and <a class="link" onclick="go('rabbi-eliezer-krohn')">Rabbi Eliezer Krohn</a>. Last updated December 2026.</div></div>
   <section><div class="wrap" style="max-width:860px;">
     <p>Halacha requires complete knowledge of the exact lineage of a baby in order to establish halachic parenthood. For that reason, many Orthodox rabbis maintain that Jewish law requires a trained supervisor in the lab to observe the procedure and storage of genetic material outside of the body.</p>
     <div class="grid g3" style="margin:26px 0;">
@@ -1510,6 +1521,7 @@
 <div class="page v2" id="page-svc-shabbos">
   <div class="stub-hero"><div class="wrap"><span class="eyebrow">Services · Shabbos Phlebotomy &amp; Injection Assistance</span><h1>Keeping time-sensitive care <em>on schedule</em></h1><p class="lead" style="max-width:66ch;">Support that works around Shabbos and daily treatment protocols — fully subsidized by PUAH.</p><div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" onclick="scrollToId('request-shabbos')">Request Shabbos blood collection</a><a class="btn ghost" href="tel:6468091407">Call 646-809-1407</a></div></div></div>
   <div class="breadcrumb"><div class="wrap">Home / Services / Shabbos Phlebotomy &amp; Injection Assistance</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-eliezer-krohn')">Rabbi Eliezer Krohn</a>. Last updated December 2026.</div></div>
   <section><div class="wrap grid g2">
     <div class="card"><h3>Shabbos Phlebotomy Collection</h3><p class="muted">PUAH has partnered with reputable phlebotomy collection agencies to provide blood collection from the patient's home on Shabbos, delivered to the patient's lab. This service is fully subsidized by PUAH.</p><div class="tag">Pending availability</div></div>
     <div class="card"><h3>Injection Assistance</h3><p class="muted">PUAH maintains a network of licensed physicians, nurses, physician assistants, and medical assistants who provide injection guidance and make house calls to administer injections — available evenings and weekends. This service is fully subsidized by PUAH.</p><div class="tag">Pending availability</div></div>
@@ -1554,6 +1566,7 @@
 <div class="page v2" id="page-svc-financial">
   <div class="stub-hero"><div class="wrap"><span class="eyebrow">Services · Financial Assistance</span><h1>Help paying for IVF <em>and fertility treatment</em></h1><p class="lead" style="max-width:66ch;">IVF and fertility treatment are expensive, and cost should not decide whether a Jewish couple can build a family. PUAH offers fertility grants, interest-free loans, community fundraising and discounted care, confidentially.</p><div style="margin-top:18px;"><a class="btn solid" onclick="scrollToId('apply-financial')">Apply confidentially</a></div></div></div>
   <div class="breadcrumb"><div class="wrap">Home / Services / Financial Assistance</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-elan-segelman')">Rabbi Elan Segelman</a>. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="grid g2">
       <div class="card"><div class="tag">01</div><h3 style="margin-top:8px;">Fertility &amp; IVF grants</h3><p class="muted">Fertility grants to assist with the cost of treatment. Available to qualified applicants based on medical need and financial circumstances. There is no formal income requirement, though the grant committee considers each applicant's financial position.</p></div>
@@ -2546,7 +2559,7 @@
         <div class="row2"><div><label>First name</label><input name="First name" type="text" autocomplete="given-name" required></div><div><label>Last name (optional)</label><input name="Last name" type="text" autocomplete="family-name"></div></div>
         <div class="row2"><div><label>Phone</label><input name="Phone" type="tel" autocomplete="tel"></div><div><label>Email</label><input name="Email" type="email" autocomplete="email" required></div></div>
         <div class="row2"><div><label>Best way to reach you</label><select name="Reach me by"><option>Phone call</option><option>Email</option><option>WhatsApp</option></select></div><div><label>What's this about?</label><select name="Topic">
-          <option>Starting IVF</option><option>Not conceiving yet</option><option>Short cycles &amp; mikveh timing</option><option>Spotting during treatment</option><option>Male fertility</option><option>Pregnancy loss</option><option>Genetic testing</option><option>Egg freezing &amp; preservation</option><option>Intimacy</option><option>I'm a physician or clinic</option><option>I'm a rav</option><option>Something else</option>
+          <option>Starting IVF</option><option>Not conceiving yet</option><option>Short cycles &amp; mikveh timing</option><option>Spotting during treatment</option><option>Male fertility</option><option>Pregnancy loss</option><option>Genetic testing</option><option>IVF in Jewish law</option><option>Egg donation</option><option>Egg freezing &amp; preservation</option><option>Intimacy</option><option>I'm a physician or clinic</option><option>I'm a rav</option><option>Something else</option>
         </select></div></div>
         <div><label>Your question (optional)</label><textarea name="Message" placeholder="Share as much or as little as you're comfortable with."></textarea></div>
         <button class="btn solid" type="submit">Send</button>
@@ -2568,6 +2581,7 @@
     <div class="topic-img"><img src="img/couple-advisor.jpg" alt="A couple speaking with a rabbi" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Starting IVF</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-eliezer-krohn')">Rabbi Eliezer Krohn</a> and Dr. Richard Grazi. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">A few starting points. Every situation is different, which is why we encourage you to speak with an advisor.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>Know the stages</h3><p>Stimulation, monitoring, egg retrieval, fertilization and transfer each raise their own medical and halachic questions. Knowing what's coming makes each step easier.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>Arrange supervision early</h3><p>Many poskim require a supervisor in the lab. Request a mashgicha as soon as your cycle is scheduled; PUAH needs at least 24 hours' notice.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>Plan around Shabbos and Yom Tov</h3><p>Monitoring, injections and procedures don't always fall on weekdays. PUAH can arrange Shabbos blood draws and injection help.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Ask before you start</h3><p>Questions about genetic testing, freezing embryos or what happens to unused embryos are easier to resolve before treatment begins.</p></div></div>
@@ -2612,6 +2626,7 @@
     <div class="topic-img"><img src="img/negative-test.jpg" alt="A pregnancy test on a bathroom counter" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Not conceiving yet</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-elan-segelman')">Rabbi Elan Segelman</a>. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">A few starting points. Every situation is different, which is why we encourage you to speak with an advisor.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>When to seek help</h3><p>The common guideline is after 12 months of trying, or 6 months if the woman is 35 or older, and sooner if there's a known concern.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>Both partners matter</h3><p>Male factors are part of many fertility challenges. A full evaluation looks at both husband and wife.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>The first tests</h3><p>Usually bloodwork, an ultrasound and a semen analysis. Some tests and procedures raise niddah questions worth asking in advance.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Finding the right doctor</h3><p>PUAH can help you understand when to move from an OB-GYN to a fertility specialist, and refer you to physicians we trust.</p></div></div>
@@ -2655,6 +2670,7 @@
     <div class="topic-img"><img src="img/calendar.jpg" alt="A bedside table with a notebook in morning light" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Short cycles &amp; mikveh timing</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-elan-segelman')">Rabbi Elan Segelman</a>. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">A few starting points. Every situation is different, which is why we encourage you to speak with an advisor.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>Confirm the timing first</h3><p>Early ovulation needs to be confirmed with tracking or monitoring before drawing conclusions.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>A medical evaluation</h3><p>Cycle length, hormones and ovulation can all be assessed. Sometimes there is a medical factor that can be treated.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>Individual halachic guidance</h3><p>Halachic questions depend on the details of each case. A rav familiar with the medical picture should guide you.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Often solvable</h3><p>Depending on the circumstances, options may include medical treatment or halachic guidance. PUAH works with you and your doctor.</p></div></div>
@@ -2698,6 +2714,7 @@
     <div class="topic-img"><img src="img/puahline-rabbi.jpg" alt="A worried woman on the phone" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Spotting during treatment</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-elan-segelman')">Rabbi Elan Segelman</a>. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">A few starting points. Every situation is different, which is why we encourage you to speak with an advisor.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>It's common</h3><p>Hormones, procedures and progesterone can all cause spotting during treatment.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>The details matter</h3><p>Whether a stain carries halachic weight depends on its color, size, where it was found and the circumstances. Ask rather than assume.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>Answers when you need them</h3><p>PUAH's rabbis answer time-sensitive questions confidentially, especially when your local rav isn't available.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Tell your doctor too</h3><p>Bleeding during treatment or pregnancy should also be discussed with your medical team.</p></div></div>
@@ -2741,6 +2758,7 @@
     <div class="topic-img"><img src="img/male-fertility.jpg" alt="A young man in a kippah, resting his head in his hand" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Male fertility</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-eliezer-krohn')">Rabbi Eliezer Krohn</a>. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">A few starting points. Every situation is different, which is why we encourage you to speak with an advisor.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>A simple first step</h3><p>A semen analysis is usually the first test, and it's quick and non-invasive.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>Halachic questions first</h3><p>There are accepted halachic methods of collection for testing and treatment. Ask before the appointment, not after.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>Treatments exist</h3><p>From lifestyle and hormonal treatment to surgical sperm retrieval, there are options even in difficult cases.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Leading specialists</h3><p>PUAH's Medical Advisory Council includes pioneers in male infertility and microsurgery.</p></div></div>
@@ -2785,6 +2803,7 @@
     <div class="topic-img"><img src="img/pregnancy-loss.jpg" alt="One person holding another's hands in comfort" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Pregnancy loss</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-gideon-weitzman')">Rabbi Gideon Weitzman</a> and <a class="link" onclick="go('rabbi-elan-segelman')">Rabbi Elan Segelman</a>. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">A few starting points. Every situation is different, which is why we encourage you to speak with an advisor.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>Grief is real</h3><p>Whatever the stage of the pregnancy, the loss deserves to be acknowledged. Our counselors are here to listen.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>Understanding why</h3><p>After two or more losses, a medical evaluation may help identify causes and guide what comes next.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>Halachic questions</h3><p>Questions about niddah status, burial and mourning often follow. PUAH's rabbis can help.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Support for both of you</h3><p>Husbands and wives often grieve differently. Counseling can help you through it together.</p></div></div>
@@ -2829,6 +2848,7 @@
     <div class="topic-img"><img src="img/genetic-testing.jpg" alt="Researchers working in a genetics laboratory" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Genetic testing</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-gideon-weitzman')">Rabbi Gideon Weitzman</a>, <a class="link" onclick="go('rabbi-eliezer-krohn')">Rabbi Eliezer Krohn</a> and Dr. Richard Grazi. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">A few starting points. Every situation is different, which is why we encourage you to speak with an advisor.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>Carrier screening</h3><p>Programs like Dor Yeshorim and expanded carrier panels show whether a couple shares risk for certain inherited conditions.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>Testing embryos</h3><p>PGT during IVF analyzes a small sample of cells. The biopsy is a lab stage that requires supervision.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>Results need context</h3><p>A result is rarely a simple yes or no. Genetic counseling helps you understand what it means.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Halachic considerations</h3><p>Testing and decisions about embryos raise halachic questions that are best discussed early.</p></div></div>
@@ -2873,6 +2893,7 @@
     <div class="topic-img"><img src="img/egg-freezing.jpg" alt="A frozen sample lifted from liquid nitrogen storage" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Egg freezing &amp; preservation</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by Dr. Richard Grazi. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">A few starting points. Every situation is different, which is why we encourage you to speak with an advisor.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>Age matters</h3><p>Egg quantity and quality decline with age, so earlier is usually better when planning ahead.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>Before cancer treatment</h3><p>Some treatments affect fertility. Preservation is time-sensitive, so ask as soon as treatment is being planned.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>Eggs or embryos</h3><p>Freezing eggs and freezing embryos raise different medical and halachic considerations.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Supervision and cost</h3><p>Supervision applies to retrieval, freezing and storage. Interest-free loans are available for preservation.</p></div></div>
@@ -2916,6 +2937,7 @@
     <div class="topic-img"><img src="img/rabbanim.jpg" alt="PUAH's rabbinic advisors" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / IVF in Jewish law</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-elan-segelman')">Rabbi Elan Segelman</a> and <a class="link" onclick="go('rabbi-eliezer-krohn')">Rabbi Eliezer Krohn</a>. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>The short <em>answer</em></h2><p class="v2-muted">An overview, not a ruling. Every couple's situation is different, so bring your own questions to a rabbi who knows both the medicine and the halacha.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>Rooted in a mitzvah</h3><p>Pru u'revu, being fruitful and multiplying, is one of the foundational mitzvos. Many leading poskim permit IVF when it helps a married couple fulfill it.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>The lab needs supervision</h3><p>Once eggs and sperm leave the body, the greatest concern is a mix-up. Many poskim require a supervisor in the lab. Before PUAH created supervision, many authorities would not permit IVF at all.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>How sperm is collected</h3><p>Collecting sperm for treatment is viewed very differently from wasting seed, but halacha still prefers some methods over others. Ask before the first semen analysis.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Some areas are debated</h3><p>Donor eggs or sperm, unused frozen embryos and genetic testing raise questions where the poskim differ. These are decided couple by couple, never in general.</p></div></div>
@@ -2935,6 +2957,14 @@
       <div class="card faq-item"><h3 style="font-size:18px;">How is sperm collected for IVF according to halacha?</h3><p class="muted" style="margin:0 0 10px;">Many leading poskim permit sperm collection when it is needed to diagnose or treat infertility, but halacha prefers methods that stay as close as possible to marital relations, such as a special sterile collection condom without spermicide. The right method depends on the treatment and the lab, so involve both your doctor and your rabbi.</p><a class="link" href="https://www.puahlibrary.org/article/halachic-methods-of-sperm-procurement-for-fertility-treatment" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Do we have to do IVF?</h3><p class="muted" style="margin:0 0 10px;">No couple is pushed into treatment. Many couples need far less than IVF: timing, ovulation medication or IUI may be enough, and some only need help with ovulation that falls before mikveh night. PUAH helps you understand the options from least to most intensive before you decide.</p><a class="link" href="https://www.puahlibrary.org/article/fertility-treatment-as-an-orthodox-jewish-couple-your-complete-guide" target="_blank" rel="noopener" style="font-size:14px;">Read the full guide ↗</a></div>
     </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('IVF in Jewish law')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+  <section class="src-sec" style="padding-top:0;"><div class="wrap">
+    <span class="eyebrow">From the sources</span>
+    <h2>A taste of the <em>halachic conversation</em></h2>
+    <div class="src-note"><strong>This is only a taste.</strong> The poskim have written at great length on these questions, and the few sources below are a small sample, shown so you can see how the discussion works. They are not a ruling, and they leave out much of the debate. For the full discussion, read the article; for an answer to your own situation, ask a rabbi.</div>
+    <p class="v2-muted" style="margin-top:18px;">How do the poskim approach IVF? Three of the sources the discussion begins with:</p>
+    <div class="grid g2" style="margin-top:18px;"><div class="card src-card"><div class="tag">Bereishit 1:28 · Mishnah Yevamos 6:6</div><p style="margin:10px 0 12px;">&ldquo;Be fruitful and multiply&rdquo; is understood by the Sages as a binding mitzvah, not only a blessing. The halacha follows Beis Hillel: the basic mitzvah is a son and a daughter, and the Sages encouraged building a family beyond that (Koheles 11:6). Most authorities view seeking medical help to fulfill it favorably.</p><a class="link" href="https://www.puahlibrary.org/article/the-mitzvah-of-pru-urvu-sources-and-application" target="_blank" rel="noopener" style="font-size:14px;">Discussed in: The Mitzvah of Pru Urvu ↗</a></div><div class="card src-card"><div class="tag">Yevamos 76a · She&rsquo;eilas Ya&rsquo;avetz I:43</div><p style="margin:10px 0 12px;">The Gemara permits extracting semen to determine whether a man may marry into the Jewish people. From this the She&rsquo;eilas Ya&rsquo;avetz concludes it may be produced when needed for a mitzvah, and most contemporary poskim permit a semen analysis when medically indicated. How the sample is collected still matters.</p><a class="link" href="https://www.puahlibrary.org/article/when-does-halacha-allow-for-a-semen-analysis" target="_blank" rel="noopener" style="font-size:14px;">Discussed in: When Does Halacha Allow for a Semen Analysis? ↗</a></div><div class="card src-card"><div class="tag">Yevamos 42a · Tzitz Eliezer 15:45</div><p style="margin:10px 0 12px;">The Sages placed great weight on knowing a child&rsquo;s parents with certainty (havchanah). The Tzitz Eliezer warned that in a busy lab, materials from many couples sit side by side for days, opening the door to a mix-up. This concern is why many poskim require supervision.</p><a class="link" href="https://www.puahlibrary.org/article/why-fertility-labs-require-supervision" target="_blank" rel="noopener" style="font-size:14px;">Discussed in: Why Fertility Labs Require Supervision ↗</a></div></div>
+    <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn ghost" href="https://www.puahlibrary.org/article/fertility-treatment-as-an-orthodox-jewish-couple-your-complete-guide" target="_blank" rel="noopener">Read the full article: Fertility Treatment as an Orthodox Jewish Couple ↗</a><a class="btn solid" href="/contact#ask" onclick="return askRabbi('IVF in Jewish law')">Ask a rabbi about your situation</a></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2961,6 +2991,7 @@
     <div class="topic-img"><img src="img/photos/couple-3.jpg" alt="Parents holding their newborn and young daughter" loading="lazy"></div>
   </div></div>
   <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / Egg donation</div></div>
+  <div class="byline"><div class="wrap">Answers on this page summarize Digital Library articles reviewed by <a class="link" onclick="go('rabbi-gideon-weitzman')">Rabbi Gideon Weitzman</a>. Last updated December 2026.</div></div>
   <section><div class="wrap">
     <div class="v2-split-head"><h2>What to <em>know</em></h2><p class="v2-muted">An overview, not a ruling. Because the questions are so personal and so weighty, PUAH does not give general rulings on egg donation. We guide each couple on their own situation.</p></div>
     <div class="v2-bento"><div class="bt bt-cream"><span class="v2-num">01</span><h3>When it's considered</h3><p>Usually when the chance of conceiving with a woman's own eggs is very low: age, generally over 45, early menopause, certain genetic conditions or other medical factors.</p></div><div class="bt bt-cream"><span class="v2-num">02</span><h3>Who is the mother?</h3><p>The poskim debate whether the egg donor or the woman who carries and gives birth is the halachic mother. The answer affects yichus, siblings and marriage.</p></div><div class="bt bt-cream"><span class="v2-num">03</span><h3>A Jewish or non-Jewish donor</h3><p>The donor's identity has halachic consequences. Depending on how motherhood is decided, a child from a non-Jewish donor may need conversion. Ask before you choose.</p></div><div class="bt bt-cream"><span class="v2-num">04</span><h3>Supervision still matters</h3><p>Even the opinions that permit egg donation require supervision, so the donated eggs are fertilized with the husband's sperm and nothing is mixed up.</p></div></div>
@@ -2976,10 +3007,18 @@
     <h2>Questions couples <em>ask us</em></h2>
     <div class="faq-layout"><div class="faq-list">
       <div class="card faq-item"><h3 style="font-size:18px;">Is egg donation permitted in halacha?</h3><p class="muted" style="margin:0 0 10px;">There is a real debate among the poskim, both about whether egg donation should be done at all and about how to proceed when it is. Because the questions are so complex and sensitive, PUAH does not issue general rulings. Our rabbis guide each couple individually on exactly how to proceed.</p><a class="link" href="https://www.puahlibrary.org/article/egg-donation-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
-      <div class="card faq-item"><h3 style="font-size:18px;">Who is the mother in halacha: the egg donor or the woman who gives birth?</h3><p class="muted" style="margin:0 0 10px;">The poskim are divided. Rav Zalman Nechemia Goldberg and the Tzitz Eliezer brought proofs that the woman who gives birth is the mother; other authorities give weight to the woman who provided the egg. The question affects Jewish status, who counts as a sibling and the laws of marriage.</p><a class="link" href="https://www.puahlibrary.org/article/defining-motherhood-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
+      <div class="card faq-item"><h3 style="font-size:18px;">Who is the mother in halacha: the egg donor or the woman who gives birth?</h3><p class="muted" style="margin:0 0 10px;">The poskim are divided. Rav Zalman Nechemia Goldberg and the Tzitz Eliezer brought proofs that the woman who gives birth is the mother, while Rabbi Yaakov Ariel held that the woman who provided the egg is the mother. The question affects Jewish status, who counts as a sibling and the laws of marriage.</p><a class="link" href="https://www.puahlibrary.org/article/defining-motherhood-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">Does it matter if the egg donor is Jewish?</h3><p class="muted" style="margin:0 0 10px;">Yes. Depending on how the question of motherhood is decided, a child born from a non-Jewish donor's egg may require conversion, and there are practical guidelines for how to proceed after birth. The choice of donor is often driven by availability, so speak with a rabbi before you decide.</p><a class="link" href="https://www.puahlibrary.org/article/egg-donation-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
       <div class="card faq-item"><h3 style="font-size:18px;">How does egg donation work?</h3><p class="muted" style="margin:0 0 10px;">It is done through IVF in three stages. The donor takes hormones to stimulate ovulation and her eggs are retrieved; the eggs are fertilized in the lab with the husband's sperm; and the embryos are transferred to the wife, who carries the pregnancy and gives birth.</p><a class="link" href="https://www.puahlibrary.org/article/the-egg-donation-journey-from-a-z" target="_blank" rel="noopener" style="font-size:14px;">Read the full article ↗</a></div>
     </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s experts privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Egg donation')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+  <section class="src-sec" style="padding-top:0;"><div class="wrap">
+    <span class="eyebrow">From the sources</span>
+    <h2>A taste of the <em>halachic conversation</em></h2>
+    <div class="src-note"><strong>This is only a taste.</strong> The poskim have written at great length on these questions, and the few sources below are a small sample, shown so you can see how the discussion works. They are not a ruling, and they leave out much of the debate. For the full discussion, read the article; for an answer to your own situation, ask a rabbi.</div>
+    <p class="v2-muted" style="margin-top:18px;">Who is the mother when one woman provides the egg and another gives birth? The poskim are divided. A few of the arguments:</p>
+    <div class="grid g2" style="margin-top:18px;"><div class="card src-card"><div class="tag">Yevamos 97b · Rav Zalman Nechemia Goldberg</div><p style="margin:10px 0 12px;">Twin brothers conceived before their mother converted, but born after, are counted as brothers through her. Since conversion severs earlier family ties, Rav Goldberg reasoned that birth itself re-established motherhood, pointing to the birth mother.</p><a class="link" href="https://www.puahlibrary.org/article/defining-motherhood-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Discussed in: Defining Motherhood in Halacha ↗</a></div><div class="card src-card"><div class="tag">Sotah 43b · Tzitz Eliezer</div><p style="margin:10px 0 12px;">A young branch grafted onto an older tree loses its status of orlah. The Tzitz Eliezer saw this as a sign that halacha follows where something grows, not its biological source, which would also point to the birth mother.</p><a class="link" href="https://www.puahlibrary.org/article/defining-motherhood-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Discussed in: Defining Motherhood in Halacha ↗</a></div><div class="card src-card"><div class="tag">Kiddushin 77a · Rabbi Yaakov Ariel</div><p style="margin:10px 0 12px;">Rabbi Ariel rejected these proofs and brought this Gemara, which suggests a child&rsquo;s status is fixed at conception. He concluded that the genetic mother, the woman who provides the egg, is the halachic mother.</p><a class="link" href="https://www.puahlibrary.org/article/defining-motherhood-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Discussed in: Defining Motherhood in Halacha ↗</a></div><div class="card src-card"><div class="tag">In practice</div><p style="margin:10px 0 12px;">Because the question is genuinely disputed, the choice of donor, the documentation and the lab supervision all carry real halachic weight. PUAH does not issue general rulings on egg donation; each couple is guided individually.</p><a class="link" href="https://www.puahlibrary.org/article/egg-donation-in-halacha" target="_blank" rel="noopener" style="font-size:14px;">Discussed in: Egg Donation in Halacha ↗</a></div></div>
+    <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn ghost" href="https://www.puahlibrary.org/article/defining-motherhood-in-halacha" target="_blank" rel="noopener">Read the full article: Defining Motherhood in Halacha ↗</a><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Egg donation')">Ask a rabbi about your situation</a></div>
   </div></section>
   <section class="alt"><div class="wrap">
     <div class="v2-split-head"><h2>Read more <em>in the Digital Library</em></h2><p class="v2-muted">In-depth articles reviewed by PUAH's rabbinic team and medical advisors. They open on puahlibrary.org.</p></div>
@@ -2991,6 +3030,242 @@
     <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
     <p>Free and completely confidential.</p>
     <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak with PUAH before you choose a donor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+  </div></div>
+</div>
+
+<!-- ========================= RABBI: RABBI MENACHEM BURSTEIN ========================= -->
+<div class="page v2" id="page-rabbi-menachem-burstein">
+  <div class="stub-hero"><div class="wrap rabbi-hero">
+    <div class="rabbi-portrait"><img src="img/team/burstein.jpg" alt="Rabbi Menachem Burstein" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Meet the Team · Founder &amp; Dean</span>
+      <h1>Rabbi Menachem Burstein</h1>
+      <p class="lead">Founder and Dean of PUAH, and one of the pioneers of fertility treatment within halacha.</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Something else')">Ask PUAH a question</a><a class="btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+    </div>
+  </div></div>
+  <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / <a class="link" onclick="go('about')">About</a> / <a class="link" onclick="go('about-team')">Meet the Team</a> / Rabbi Menachem Burstein</div></div>
+  <section><div class="wrap">
+    <div class="faq-layout"><div>
+      <span class="eyebrow">About</span>
+      <h2>Rabbi Menachem Burstein</h2>
+      <p style="font-size:18px;line-height:1.7;">Born in Uruguay, Rabbi Burstein studied at Yeshivat Merkaz HaRav in Jerusalem and received ordination from the Chief Rabbinate of Israel. He developed close relationships with the leading poskim of the generation — including Rav Mordechai Eliyahu, Rav Ovadia Yosef, Rav Yosef Shalom Elyashiv, and Rav Shlomo Zalman Auerbach zt"l. At the request of his teacher, Rav Mordechai Eliyahu zt"l, he set out to find a halachic path for couples using new fertility treatments, and founded PUAH in 1980. He co-authored the multi-volume <em>Sefer PUAH</em> with Rabbi Gavriel Goldman and the <em>Shu"t PUAH</em> responsa with Rabbi Aryeh Katz, alongside many other seforim and articles on fertility and Halacha. His guiding conviction: no couple should go without children because of halacha.</p>
+      <p class="v2-muted" style="margin-top:22px;">PUAH's rabbis work alongside its medical advisors so couples get answers that respect both the medicine and the halacha. <a class="link" onclick="go('about-team')">Meet the rest of the team →</a></p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s rabbis privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Something else')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+
+  <div class="v2-final soft"><div class="v2-wrap">
+    <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
+    <p>Free and completely confidential.</p>
+    <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+  </div></div>
+</div>
+
+<!-- ========================= RABBI: RABBI ELAN SEGELMAN ========================= -->
+<div class="page v2" id="page-rabbi-elan-segelman">
+  <div class="stub-hero"><div class="wrap rabbi-hero">
+    <div class="rabbi-portrait"><img src="img/team/segelman.jpg" alt="Rabbi Elan Segelman" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Meet the Team · Rabbinic Director — USA</span>
+      <h1>Rabbi Elan Segelman</h1>
+      <p class="lead">PUAH's Rabbinic Director in America and Rabbi of the Young Israel of Hancock Park, Los Angeles.</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Something else')">Ask PUAH a question</a><a class="btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+    </div>
+  </div></div>
+  <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / <a class="link" onclick="go('about')">About</a> / <a class="link" onclick="go('about-team')">Meet the Team</a> / Rabbi Elan Segelman</div></div>
+  <section><div class="wrap">
+    <div class="faq-layout"><div>
+      <span class="eyebrow">About</span>
+      <h2>Rabbi Elan Segelman</h2>
+      <p style="font-size:18px;line-height:1.7;">Rabbinic Director for PUAH in America and Rabbi of the Young Israel of Hancock Park, Los Angeles. Before moving west in 2021 he was the founding rav of Kehilas Torah Temimah in Queens. He leads PUAH&rsquo;s work on the West Coast and trains and mentors PUAH&rsquo;s rabbinic advisors.</p>
+      <p class="v2-muted" style="margin-top:22px;">PUAH's rabbis work alongside its medical advisors so couples get answers that respect both the medicine and the halacha. <a class="link" onclick="go('about-team')">Meet the rest of the team →</a></p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s rabbis privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Something else')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+  <section class="alt"><div class="wrap">
+    <div class="v2-split-head"><h2>Articles reviewed by <em>Rabbi Elan Segelman</em></h2><p class="v2-muted">12 articles in PUAH's Digital Library carry Rabbi Elan Segelman's review. They open on puahlibrary.org.</p></div>
+    <div class="lib-list"><a class="lib-row" href="https://www.puahlibrary.org/article/determining-niddah-status-after-loss" target="_blank" rel="noopener"><span>Determining Niddah Status After Loss</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/does-fertility-testing-render-a-woman-a-niddah" target="_blank" rel="noopener"><span>Does Fertility Testing Render a Woman a Niddah?</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/early-ovulation-and-mikvah-timing" target="_blank" rel="noopener"><span>Early Ovulation and Mikvah Timing</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/hsg-and-niddah-status" target="_blank" rel="noopener"><span>HSG and Niddah Status</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/husband-administering-fertility-injections" target="_blank" rel="noopener"><span>Husband Administering Fertility Injections</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/iui-during-niddah" target="_blank" rel="noopener"><span>IUI During Niddah</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/shortening-or-delaying-the-cycle-halachically" target="_blank" rel="noopener"><span>Shortening or Delaying the Cycle Halachically</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/the-mitzvah-of-pru-urvu-sources-and-application" target="_blank" rel="noopener"><span>The Mitzvah of Pru Urvu: Sources and Application</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/transvaginal-ultrasounds-and-niddah" target="_blank" rel="noopener"><span>Transvaginal Ultrasounds and Niddah</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/using-maaser-kesafim-for-fertility-treatment" target="_blank" rel="noopener"><span>Using Maaser Kesafim for Fertility Treatment</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/why-fertility-labs-require-supervision" target="_blank" rel="noopener"><span>Why Fertility Labs Require Supervision</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/yichud-with-a-doctor-or-therapist" target="_blank" rel="noopener"><span>Yichud with a Doctor or Therapist</span><i>↗</i></a></div>
+  </div></section>
+
+  <div class="v2-final soft"><div class="v2-wrap">
+    <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
+    <p>Free and completely confidential.</p>
+    <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+  </div></div>
+</div>
+
+<!-- ========================= RABBI: RABBI ELIEZER KROHN ========================= -->
+<div class="page v2" id="page-rabbi-eliezer-krohn">
+  <div class="stub-hero"><div class="wrap rabbi-hero">
+    <div class="rabbi-portrait"><img src="img/team/krohn.jpg" alt="Rabbi Eliezer Krohn" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Meet the Team · Rabbinic Advisor — USA</span>
+      <h1>Rabbi Eliezer Krohn</h1>
+      <p class="lead">PUAH rabbinic advisor, posek, lecturer and mohel, guiding couples through the halachic and medical questions of treatment.</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Something else')">Ask PUAH a question</a><a class="btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+    </div>
+  </div></div>
+  <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / <a class="link" onclick="go('about')">About</a> / <a class="link" onclick="go('about-team')">Meet the Team</a> / Rabbi Eliezer Krohn</div></div>
+  <section><div class="wrap">
+    <div class="faq-layout"><div>
+      <span class="eyebrow">About</span>
+      <h2>Rabbi Eliezer Krohn</h2>
+      <p style="font-size:18px;line-height:1.7;">A sought-after posek, lecturer, and mohel who received semicha from Beis Medrash Gavoha of Lakewood. He trained with PUAH&rsquo;s rabbanim in Jerusalem and now guides couples through the halachic and medical questions of treatment, working with physicians and leading poskim. More than a thousand of his halacha shiurim are available online.</p>
+      <p class="v2-muted" style="margin-top:22px;">PUAH's rabbis work alongside its medical advisors so couples get answers that respect both the medicine and the halacha. <a class="link" onclick="go('about-team')">Meet the rest of the team →</a></p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s rabbis privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Something else')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+  <section class="alt"><div class="wrap">
+    <div class="v2-split-head"><h2>Articles reviewed by <em>Rabbi Eliezer Krohn</em></h2><p class="v2-muted">18 articles in PUAH's Digital Library carry Rabbi Eliezer Krohn's review. They open on puahlibrary.org.</p></div>
+    <div class="lib-list"><a class="lib-row" href="https://www.puahlibrary.org/article/egg-retrieval-on-shabbos" target="_blank" rel="noopener"><span>Egg Retrieval on Shabbos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/embryo-transfer-on-shabbos" target="_blank" rel="noopener"><span>Embryo Transfer on Shabbos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/fertility-monitoring-on-shabbos" target="_blank" rel="noopener"><span>Fertility Monitoring on Shabbos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/halachic-methods-of-sperm-procurement-for-fertility-treatment" target="_blank" rel="noopener"><span>Halachic Methods of Sperm Procurement for Fertility Treatment</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/halachic-status-and-handling-of-embryos" target="_blank" rel="noopener"><span>Halachic Status and Handling of Embryos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/iui-on-shabbos" target="_blank" rel="noopener"><span>IUI on Shabbos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/injections-on-shabbos" target="_blank" rel="noopener"><span>Injections on Shabbos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/kohanim-and-art" target="_blank" rel="noopener"><span>Kohanim and ART</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/mamzerut-questions-in-art" target="_blank" rel="noopener"><span>Mamzerut Questions in ART</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/pgt-and-gender-selection-in-halacha" target="_blank" rel="noopener"><span>PGT and Gender Selection in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/petzuah-dakkah-and-male-surgery" target="_blank" rel="noopener"><span>Petzuah Dakkah and Male Surgery</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/supervision-on-shabbos" target="_blank" rel="noopener"><span>Supervision on Shabbos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/taking-fertility-medication-on-shabbos" target="_blank" rel="noopener"><span>Taking Fertility Medication on Shabbos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/the-mikvah-lady" target="_blank" rel="noopener"><span>The Mikvah Lady</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/when-does-halacha-allow-for-a-semen-analysis" target="_blank" rel="noopener"><span>When Does Halacha Allow for a Semen Analysis?</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/which-stages-require-hashgacha" target="_blank" rel="noopener"><span>Which Stages Require Hashgacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/yichus-in-assisted-reproduction" target="_blank" rel="noopener"><span>Yichus in Assisted Reproduction</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/zera-levatala-and-medical-necessity" target="_blank" rel="noopener"><span>Zera Levatala and Medical Necessity</span><i>↗</i></a></div>
+  </div></section>
+
+  <div class="v2-final soft"><div class="v2-wrap">
+    <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
+    <p>Free and completely confidential.</p>
+    <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+  </div></div>
+</div>
+
+<!-- ========================= RABBI: RABBI DOVID BOGOPULSKY ========================= -->
+<div class="page v2" id="page-rabbi-dovid-bogopulsky">
+  <div class="stub-hero"><div class="wrap rabbi-hero">
+    <div class="rabbi-portrait"><img src="img/team/bogopulsky.jpg" alt="Rabbi Dovid Bogopulsky" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Meet the Team · Regional Director — Florida</span>
+      <h1>Rabbi Dovid Bogopulsky</h1>
+      <p class="lead">PUAH's Regional Director for Florida, supporting couples across South Florida.</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Something else')">Ask PUAH a question</a><a class="btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+    </div>
+  </div></div>
+  <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / <a class="link" onclick="go('about')">About</a> / <a class="link" onclick="go('about-team')">Meet the Team</a> / Rabbi Dovid Bogopulsky</div></div>
+  <section><div class="wrap">
+    <div class="faq-layout"><div>
+      <span class="eyebrow">About</span>
+      <h2>Rabbi Dovid Bogopulsky</h2>
+      <p style="font-size:18px;line-height:1.7;">Assistant rabbi at the Boca Jewish Center and rebbe at the Yeshiva of South Florida. He leads PUAH&rsquo;s Florida branch, launched in 2026, supporting couples across South Florida.</p>
+      <p class="v2-muted" style="margin-top:22px;">PUAH's rabbis work alongside its medical advisors so couples get answers that respect both the medicine and the halacha. <a class="link" onclick="go('about-team')">Meet the rest of the team →</a></p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s rabbis privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Something else')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+
+  <div class="v2-final soft"><div class="v2-wrap">
+    <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
+    <p>Free and completely confidential.</p>
+    <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+  </div></div>
+</div>
+
+<!-- ========================= RABBI: RABBI MEIR GAVRIEL ELBAZ ========================= -->
+<div class="page v2" id="page-rabbi-meir-gavriel-elbaz">
+  <div class="stub-hero"><div class="wrap rabbi-hero">
+    <div class="rabbi-portrait"><img src="img/team/elbaz.jpg" alt="Rabbi Meir Gavriel Elbaz" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Meet the Team · Rabbinic Advisor — USA</span>
+      <h1>Rabbi Meir Gavriel Elbaz</h1>
+      <p class="lead">PUAH rabbinic advisor and Sephardic halachic authority, Rabbi of Congregation Ohel Simcha in Queens.</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Something else')">Ask PUAH a question</a><a class="btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+    </div>
+  </div></div>
+  <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / <a class="link" onclick="go('about')">About</a> / <a class="link" onclick="go('about-team')">Meet the Team</a> / Rabbi Meir Gavriel Elbaz</div></div>
+  <section><div class="wrap">
+    <div class="faq-layout"><div>
+      <span class="eyebrow">About</span>
+      <h2>Rabbi Meir Gavriel Elbaz</h2>
+      <p style="font-size:18px;line-height:1.7;">Rabbi of Congregation Ohel Simcha in Queens and Sephardic Director at Lander College for Men. He heads the English division of Halacha Yomit and serves as Av Bet Din of Badatz Meorot Ha'Mishpat. Hundreds of his practical halacha classes are available on TorahAnytime and YU Torah.</p>
+      <p class="v2-muted" style="margin-top:22px;">PUAH's rabbis work alongside its medical advisors so couples get answers that respect both the medicine and the halacha. <a class="link" onclick="go('about-team')">Meet the rest of the team →</a></p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s rabbis privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Something else')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+
+  <div class="v2-final soft"><div class="v2-wrap">
+    <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
+    <p>Free and completely confidential.</p>
+    <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+  </div></div>
+</div>
+
+<!-- ========================= RABBI: RABBI YONI DANZGER ========================= -->
+<div class="page v2" id="page-rabbi-yoni-danzger">
+  <div class="stub-hero"><div class="wrap rabbi-hero">
+    <div class="rabbi-portrait"><img src="img/team/danzger.jpg" alt="Rabbi Yoni Danzger" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Meet the Team · Regional Director — East Coast</span>
+      <h1>Rabbi Yoni Danzger</h1>
+      <p class="lead">PUAH's Regional Director for the East Coast and Rabbi of The Roslyn Synagogue.</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Something else')">Ask PUAH a question</a><a class="btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+    </div>
+  </div></div>
+  <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / <a class="link" onclick="go('about')">About</a> / <a class="link" onclick="go('about-team')">Meet the Team</a> / Rabbi Yoni Danzger</div></div>
+  <section><div class="wrap">
+    <div class="faq-layout"><div>
+      <span class="eyebrow">About</span>
+      <h2>Rabbi Yoni Danzger</h2>
+      <p style="font-size:18px;line-height:1.7;">Rabbi of The Roslyn Synagogue in Roslyn Heights, NY, since 2021, succeeding its founding rabbi. Raised in Woodmere, he studied at Yeshivat Sha&rsquo;alvim, received semicha from RIETS and holds an M.A. in Social-Organizational Psychology from Teachers College, Columbia University.</p>
+      <p class="v2-muted" style="margin-top:22px;">PUAH's rabbis work alongside its medical advisors so couples get answers that respect both the medicine and the halacha. <a class="link" onclick="go('about-team')">Meet the rest of the team →</a></p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s rabbis privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Something else')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+
+  <div class="v2-final soft"><div class="v2-wrap">
+    <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
+    <p>Free and completely confidential.</p>
+    <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+  </div></div>
+</div>
+
+<!-- ========================= RABBI: RABBI GIDEON WEITZMAN ========================= -->
+<div class="page v2" id="page-rabbi-gideon-weitzman">
+  <div class="stub-hero"><div class="wrap rabbi-hero">
+    <div class="rabbi-portrait"><img src="img/team/weitzman.jpg" alt="Rabbi Gideon Weitzman" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Meet the Team · Rabbinic Advisor</span>
+      <h1>Rabbi Gideon Weitzman</h1>
+      <p class="lead">Head of PUAH's English-speaking section in Israel and a published scholar on IVF, genetics and halacha.</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Something else')">Ask PUAH a question</a><a class="btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+    </div>
+  </div></div>
+  <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / <a class="link" onclick="go('about')">About</a> / <a class="link" onclick="go('about-team')">Meet the Team</a> / Rabbi Gideon Weitzman</div></div>
+  <section><div class="wrap">
+    <div class="faq-layout"><div>
+      <span class="eyebrow">About</span>
+      <h2>Rabbi Gideon Weitzman</h2>
+      <p style="font-size:18px;line-height:1.7;">Heads PUAH's English-speaking section in Israel and is rabbi of the Merkaz Modiin Synagogue. Born in Britain, he studied at Yeshivat Beit El, received semicha from the Chief Rabbinate of Israel, and was founding head of the Kansas City Community Kollel. His research on IVF, sperm extraction and genetic counseling has appeared in the <em>Journal of Genetic Counseling</em> and <em>Early Human Development</em>; he writes regularly for <em>Techumin</em>, has served as a visiting principal associate at Albert Einstein College of Medicine, and is the author of <em>His Words, Their Voices</em> and books on the thought of Rav Kook.</p>
+      <p class="v2-muted" style="margin-top:22px;">PUAH's rabbis work alongside its medical advisors so couples get answers that respect both the medicine and the halacha. <a class="link" onclick="go('about-team')">Meet the rest of the team →</a></p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s rabbis privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Something else')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+  <section class="alt"><div class="wrap">
+    <div class="v2-split-head"><h2>Articles reviewed by <em>Rabbi Gideon Weitzman</em></h2><p class="v2-muted">18 articles in PUAH's Digital Library carry Rabbi Gideon Weitzman's review. They open on puahlibrary.org.</p></div>
+    <div class="lib-list"><a class="lib-row" href="https://www.puahlibrary.org/article/burial-and-mourning-guidelines" target="_blank" rel="noopener"><span>Burial and Mourning Guidelines</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/cvs-and-amniocentesis-in-halacha" target="_blank" rel="noopener"><span>CVS and Amniocentesis in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/calculating-mikvah-timing-after-miscarriage" target="_blank" rel="noopener"><span>Calculating Mikvah Timing After Miscarriage</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/defining-motherhood-in-halacha" target="_blank" rel="noopener"><span>Defining Motherhood in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/egg-donation-in-halacha" target="_blank" rel="noopener"><span>Egg Donation in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/embryo-donation-in-halacha" target="_blank" rel="noopener"><span>Embryo Donation in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/ethical-considerations-of-third-party-reproduction" target="_blank" rel="noopener"><span>Ethical Considerations of Third-Party Reproduction</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/halachos-of-labor-on-shabbos" target="_blank" rel="noopener"><span>Halachos of Labor on Shabbos</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/halachos-of-miscarriage" target="_blank" rel="noopener"><span>Halachos of Miscarriage</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/inheritance-issues-in-art" target="_blank" rel="noopener"><span>Inheritance Issues in ART</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/nipt-in-halacha" target="_blank" rel="noopener"><span>NIPT in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/ovarian-and-uterine-transplantation-in-halacha" target="_blank" rel="noopener"><span>Ovarian and Uterine Transplantation in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/prenatal-testing-in-halacha" target="_blank" rel="noopener"><span>Prenatal Testing in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/scheduling-a-bris-milah-and-pidyon-haben" target="_blank" rel="noopener"><span>Scheduling a Bris Milah and Pidyon Haben</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/sperm-donation-in-halacha" target="_blank" rel="noopener"><span>Sperm Donation in Halacha</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/taharah-after-birth" target="_blank" rel="noopener"><span>Taharah After Birth</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/when-a-woman-becomes-niddah-during-labor" target="_blank" rel="noopener"><span>When a Woman Becomes Niddah During Labor</span><i>↗</i></a><a class="lib-row" href="https://www.puahlibrary.org/article/yibum-and-assisted-reproduction" target="_blank" rel="noopener"><span>Yibum and Assisted Reproduction</span><i>↗</i></a></div>
+  </div></section>
+
+  <div class="v2-final soft"><div class="v2-wrap">
+    <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
+    <p>Free and completely confidential.</p>
+    <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+  </div></div>
+</div>
+
+<!-- ========================= RABBI: RABBI ELCHANAN LEWIS ========================= -->
+<div class="page v2" id="page-rabbi-elchanan-lewis">
+  <div class="stub-hero"><div class="wrap rabbi-hero">
+    <div class="rabbi-portrait"><img src="img/team/lewis.jpg" alt="Rabbi Elchanan Lewis" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Meet the Team · Rabbinic Advisor — English Dept.</span>
+      <h1>Rabbi Elchanan Lewis</h1>
+      <p class="lead">PUAH rabbinic advisor in the English department, serving couples from Israel.</p>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn solid" href="/contact#ask" onclick="return askRabbi('Something else')">Ask PUAH a question</a><a class="btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
+    </div>
+  </div></div>
+  <div class="breadcrumb"><div class="wrap"><a class="link" onclick="go('home')">Home</a> / <a class="link" onclick="go('about')">About</a> / <a class="link" onclick="go('about-team')">Meet the Team</a> / Rabbi Elchanan Lewis</div></div>
+  <section><div class="wrap">
+    <div class="faq-layout"><div>
+      <span class="eyebrow">About</span>
+      <h2>Rabbi Elchanan Lewis</h2>
+      <p style="font-size:18px;line-height:1.7;">Ordained by the Chief Rabbinate of Israel; rabbi of Congregation Tiferet Avot in Efrat and a longtime halachic responder.</p>
+      <p class="v2-muted" style="margin-top:22px;">PUAH's rabbis work alongside its medical advisors so couples get answers that respect both the medicine and the halacha. <a class="link" onclick="go('about-team')">Meet the rest of the team →</a></p>
+    </div><aside class="ask-cta" aria-label="Ask your own question"><span class="eyebrow">Ask the Rabbi</span><h3>Have a question of your own?</h3><p>Ask PUAH&rsquo;s rabbis privately. Nothing you share leaves our team without your permission.</p><ul><li>Free of charge, always</li><li>Private and confidential</li><li>Answered by PUAH&rsquo;s rabbis and advisors</li></ul><a class="v2-btn" href="/contact#ask" onclick="return askRabbi('Something else')">Ask your question privately</a><span class="fine">Time-sensitive? Call <a href="tel:8889937824">888.993.7824</a></span></aside></div>
+  </div></section>
+
+  <div class="v2-final soft"><div class="v2-wrap">
+    <h2 class="v2-h2">You don't have to <em>figure this out alone</em></h2>
+    <p>Free and completely confidential.</p>
+    <div class="v2-ctas" style="justify-content:center;"><a class="v2-btn" onclick="go('contact')">Speak to an advisor</a><a class="v2-btn ghost" href="tel:8889937824">Call 888.993.7824</a></div>
   </div></div>
 </div>
 
@@ -3162,7 +3437,7 @@
       </div>
       <div><h4>Organization</h4><div class="foot-links"><a onclick="go('about')">About</a><a onclick="go('services')">Services</a><a onclick="go('pillars')">The Three Pillars</a><a onclick="go('getinvolved')">Get Involved</a><a onclick="go('give')">Ways to Give</a></div></div>
       <div><h4>Get Support</h4><div class="foot-links"><a onclick="go('svc-guidance')">Guidance &amp; Support</a><a onclick="go('svc-ask')">Ask the Rabbi</a><a onclick="go('svc-lab')">Lab Supervision</a><a onclick="go('svc-financial')">Financial Assistance</a><a onclick="go('contact')">Contact</a></div></div>
-      <div><h4>Resources</h4><div class="foot-links"><a onclick="go('resources')">Digital Library</a><a onclick="go('books')">Purchase Books</a><a onclick="go('dictionary')">Fertility Dictionary</a></div></div>
+      <div><h4>Resources</h4><div class="foot-links"><a onclick="go('resources')">Digital Library</a><a onclick="go('books')">Purchase Books</a><a onclick="go('dictionary')">Fertility Dictionary</a><a onclick="go('topic-ivf-judaism')">Is IVF Allowed in Judaism?</a><a onclick="go('topic-egg-donation')">Egg Donation &amp; Halacha</a><a onclick="go('svc-ask-answers')">Answered Questions</a></div></div>
     </div>
     <div class="sep"></div>
     <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px;color:#7f8d97;">

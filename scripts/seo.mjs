@@ -143,6 +143,38 @@ export const META = {
     title: 'Genetic Testing, PGT & Carrier Screening | PUAH',
     description: 'Carrier screening, PGT or a result you don\'t understand? PUAH helps with the medical and halachic questions genetic testing raises. Free and confidential.',
   },
+  'rabbi-menachem-burstein': {
+    title: "Rabbi Menachem Burstein | Founder & Dean | PUAH",
+    description: "Born in Uruguay, Rabbi Burstein studied at Yeshivat Merkaz HaRav in Jerusalem and received ordination from the Chief Rabbinate of Israel. He developed\u2026",
+  },
+  'rabbi-elan-segelman': {
+    title: "Rabbi Elan Segelman | Rabbinic Director, USA | PUAH",
+    description: "Rabbinic Director for PUAH in America and Rabbi of the Young Israel of Hancock Park, Los Angeles. Before moving west in 2021 he was the founding rav of\u2026",
+  },
+  'rabbi-eliezer-krohn': {
+    title: "Rabbi Eliezer Krohn | Rabbinic Advisor, USA | PUAH",
+    description: "A sought-after posek, lecturer, and mohel who received semicha from Beis Medrash Gavoha of Lakewood. He trained with PUAH\u2019s rabbanim in Jerusalem and now\u2026",
+  },
+  'rabbi-dovid-bogopulsky': {
+    title: "Rabbi Dovid Bogopulsky | Regional Director, Florida | PUAH",
+    description: "Assistant rabbi at the Boca Jewish Center and rebbe at the Yeshiva of South Florida. He leads PUAH\u2019s Florida branch, launched in 2026, supporting couples\u2026",
+  },
+  'rabbi-meir-gavriel-elbaz': {
+    title: "Rabbi Meir Gavriel Elbaz | Rabbinic Advisor, USA | PUAH",
+    description: "Rabbi of Congregation Ohel Simcha in Queens and Sephardic Director at Lander College for Men. He heads the English division of Halacha Yomit and serves\u2026",
+  },
+  'rabbi-yoni-danzger': {
+    title: "Rabbi Yoni Danzger | Regional Director, East Coast | PUAH",
+    description: "Rabbi of The Roslyn Synagogue in Roslyn Heights, NY, since 2021, succeeding its founding rabbi. Raised in Woodmere, he studied at Yeshivat Sha\u2019alvim\u2026",
+  },
+  'rabbi-gideon-weitzman': {
+    title: "Rabbi Gideon Weitzman | Rabbinic Advisor | PUAH",
+    description: "Heads PUAH's English-speaking section in Israel and is rabbi of the Merkaz Modiin Synagogue. Born in Britain, he studied at Yeshivat Beit El, received\u2026",
+  },
+  'rabbi-elchanan-lewis': {
+    title: "Rabbi Elchanan Lewis | Rabbinic Advisor, English Dept. | PUAH",
+    description: "Ordained by the Chief Rabbinate of Israel; rabbi of Congregation Tiferet Avot in Efrat and a longtime halachic responder.",
+  },
   'topic-ivf-judaism': {
     title: 'Is IVF Allowed in Judaism? IVF & Halacha Explained | PUAH',
     description: "Is IVF permitted in Jewish law? PUAH's rabbis explain what halacha says about IVF, lab supervision and sperm collection, with links to in-depth articles.",
@@ -164,6 +196,7 @@ export const OG_IMAGES = {
   'topic-genetics': '/img/genetic-testing.jpg', 'topic-preserve': '/img/egg-freezing.jpg', 'svc-lab': '/img/mashgicha-lab.jpg',
   'svc-financial': '/img/paying-for-treatment.jpg', 'svc-guidance': '/img/photos/couple-2.jpg', 'about-team': '/img/team.jpg',
   'svc-ask': '/img/puahline-rabbi.jpg', 'topic-ivf-judaism': '/img/rabbanim.jpg', 'topic-egg-donation': '/img/photos/couple-3.jpg', 'svc-ask-answers': '/img/puahline-rabbi.jpg',
+  'rabbi-menachem-burstein': '/img/team/burstein.jpg', 'rabbi-elan-segelman': '/img/team/segelman.jpg', 'rabbi-eliezer-krohn': '/img/team/krohn.jpg', 'rabbi-dovid-bogopulsky': '/img/team/bogopulsky.jpg', 'rabbi-meir-gavriel-elbaz': '/img/team/elbaz.jpg', 'rabbi-yoni-danzger': '/img/team/danzger.jpg', 'rabbi-gideon-weitzman': '/img/team/weitzman.jpg', 'rabbi-elchanan-lewis': '/img/team/lewis.jpg',
 };
 
 // Breadcrumb parents for second-level pages.
@@ -246,12 +279,27 @@ const TEAM_SAME_AS = {
 };
 
 function teamPeople(html) {
-  return [...html.matchAll(/<div id="(rabbi-[a-z-]+)" class="card[\s\S]*?<h3[^>]*>(Rabbi [^<]+)<\/h3>(?:<div class="tag">([^<]+)<\/div>)?[\s\S]*?<p class="muted"[^>]*>([\s\S]*?)<\/p>/g)]
-    .map(([, id, name, role, bio]) => {
-      const person = { '@type': 'Person', '@id': `${SITE}/about/team#${id}`, url: `${SITE}/about/team#${id}`, name: text(name), jobTitle: role ? text(role) : (/Burstein/.test(name) ? 'Founder & Dean' : 'Rabbinic Advisor'), description: text(bio), worksFor: { '@id': ORG_ID } };
-      if (TEAM_SAME_AS[id]) person.sameAs = TEAM_SAME_AS[id];
-      return person;
-    });
+  return [...html.matchAll(/<div id="(rabbi-[a-z-]+)" class="card[\s\S]*?<h3[^>]*>(?:<a[^>]*>)?(Rabbi [^<]+)(?:<\/a>)?<\/h3>(?:<div class="tag">([^<]+)<\/div>)?[\s\S]*?<p class="muted"[^>]*>([\s\S]*?)<\/p>/g)]
+    .map(([, id, name, role, bio]) => rabbiPerson(id, name, role, bio));
+}
+
+// One rabbi: the Person on their own profile page (/about/team/<id>).
+function rabbiPerson(id, name, role, bio) {
+  const url = `${SITE}/about/team/${id}`;
+  const person = { '@type': 'Person', '@id': url + '#person', url, name: text(name), jobTitle: role ? text(role) : (/Burstein/.test(name) ? 'Founder & Dean' : 'Rabbinic Advisor'), description: text(bio), worksFor: { '@id': ORG_ID } };
+  if (TEAM_SAME_AS[id]) person.sameAs = TEAM_SAME_AS[id];
+  return person;
+}
+
+function profilePerson(id, html) {
+  const name = (html.match(/<h1>([^<]+)<\/h1>/) || [])[1];
+  const role = (html.match(/<span class="eyebrow">Meet the Team · ([^<]+)<\/span>/) || [])[1];
+  const bio = (html.match(/<p style="font-size:18px;line-height:1.7;">([\s\S]*?)<\/p>/) || [])[1];
+  const img = (html.match(/<div class="rabbi-portrait"><img src="([^"]+)"/) || [])[1];
+  if (!name || !bio) return null;
+  const person = rabbiPerson(id, name, role && decode(role), bio);
+  if (img) person.image = `${SITE}/${img.replace(/^\//, '')}`;
+  return person;
 }
 
 // Q&A on a page: Ask the Rabbi's "Q. / A." cards, and any card marked
@@ -276,6 +324,12 @@ export function jsonLd({ id, path, url, title, description, name, html, routes, 
     const parts = path.split('/').filter(Boolean);
     const items = [{ name: 'Home', item: SITE + '/' }];
     if (parts.length > 1 && PARENT[parts[0]]) items.push({ name: names(PARENT[parts[0]]), item: SITE + '/' + parts[0] });
+    // Deeper pages (/about/team/<rabbi>): add each intermediate page that exists.
+    for (let i = 2; i < parts.length; i++) {
+      const sub = '/' + parts.slice(0, i).join('/');
+      const subId = Object.keys(routes).find((k) => routes[k] === sub);
+      if (subId) items.push({ name: names(subId), item: SITE + sub });
+    }
     items.push({ name, item: url });
     graph.push({ '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, ...it })) });
     page.breadcrumb = { '@id': url + '#breadcrumb' };
@@ -295,6 +349,17 @@ export function jsonLd({ id, path, url, title, description, name, html, routes, 
   if (id === 'about-council') {
     const people = councilPeople(html);
     if (people.length) page.mainEntity = { '@type': 'ItemList', name: 'PUAH Medical Advisory Council', itemListElement: people.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: p })) };
+  }
+  // "Reviewed by" byline under the breadcrumb (topic and service pages).
+  const byline = html.match(/<div class="byline"><div class="wrap">([\s\S]*?)<\/div><\/div>/);
+  if (byline) {
+    page.reviewedBy = [...byline[1].matchAll(/(?:<a class="link" (?:onclick="go\('|href="\/about\/team\/)(rabbi-[a-z-]+)['"][^>]*>)?((?:Rabbi|Dr\.) [A-Z][^<,.]*?)(?=<\/a>|,| and |\. )/g)]
+      .map(([, rid, nm]) => (rid ? { '@id': `${SITE}/about/team/${rid}#person`, name: text(nm) } : { '@type': 'Person', name: text(nm) }));
+    page.lastReviewed = '2026-12-17';
+  }
+  if (id.startsWith('rabbi-')) {
+    const person = profilePerson(id, html);
+    if (person) { page['@type'] = 'ProfilePage'; page.mainEntity = person; }
   }
   if (id === 'about-team') {
     const people = teamPeople(html);
