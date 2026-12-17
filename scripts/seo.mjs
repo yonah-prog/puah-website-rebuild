@@ -237,9 +237,21 @@ function councilPeople(html) {
     .map(([, name, role, place]) => ({ '@type': 'Person', name: text(name), jobTitle: text(role), worksFor: { '@type': 'Organization', name: text(place) }, affiliation: { '@id': ORG_ID } }));
 }
 
+// Public profiles for team members (schema.org sameAs), keyed by card id.
+const TEAM_SAME_AS = {
+  'rabbi-eliezer-krohn': ['https://torahanytime.com/speakers/122', 'https://torahdownloads.com/s-144-rabbi-eliezer-krohn.html'],
+  'rabbi-meir-gavriel-elbaz': ['https://www.yutorah.org/teachers/Rabbi-Meir-Gavriel-Elbaz', 'https://launch.torahanytime.com/speakers/52'],
+  'rabbi-yoni-danzger': ['https://www.roslynsynagogue.org/about-us'],
+  'rabbi-gideon-weitzman': ['https://ktav.com/pages/gideon-weitzman', 'https://mizrachi.org.uk/amo-team/rav-gideon-weitzman', 'https://torahinmotion.org/speakers/rabbi-gideon-weitzman'],
+};
+
 function teamPeople(html) {
-  return [...html.matchAll(/<h3[^>]*>(Rabbi [^<]+)<\/h3>(?:<div class="tag">([^<]+)<\/div>)?/g)]
-    .map(([, name, role]) => ({ '@type': 'Person', name: text(name), jobTitle: role ? text(role) : (/Burstein/.test(name) ? 'Founder & Dean' : 'Rabbinic Advisor'), worksFor: { '@id': ORG_ID } }));
+  return [...html.matchAll(/<div id="(rabbi-[a-z-]+)" class="card[\s\S]*?<h3[^>]*>(Rabbi [^<]+)<\/h3>(?:<div class="tag">([^<]+)<\/div>)?[\s\S]*?<p class="muted"[^>]*>([\s\S]*?)<\/p>/g)]
+    .map(([, id, name, role, bio]) => {
+      const person = { '@type': 'Person', '@id': `${SITE}/about/team#${id}`, url: `${SITE}/about/team#${id}`, name: text(name), jobTitle: role ? text(role) : (/Burstein/.test(name) ? 'Founder & Dean' : 'Rabbinic Advisor'), description: text(bio), worksFor: { '@id': ORG_ID } };
+      if (TEAM_SAME_AS[id]) person.sameAs = TEAM_SAME_AS[id];
+      return person;
+    });
 }
 
 // Q&A on a page: Ask the Rabbi's "Q. / A." cards, and any card marked
