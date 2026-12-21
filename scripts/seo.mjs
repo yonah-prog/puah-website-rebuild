@@ -149,11 +149,11 @@ export const META = {
   },
   'rabbi-elan-segelman': {
     title: "Rabbi Elan Segelman | Rabbinic Director, USA | PUAH",
-    description: "Rabbinic Director for PUAH in America and Rabbi of the Young Israel of Hancock Park, Los Angeles. Before moving west in 2021 he was the founding rav of\u2026",
+    description: "Rabbinic Director of PUAH America and Rav of the Young Israel of Hancock Park, Los Angeles. A former Lander College rebbe and medical-halacha educator at New York Medical College.\u2026",
   },
   'rabbi-eliezer-krohn': {
     title: "Rabbi Eliezer Krohn | Rabbinic Advisor, USA | PUAH",
-    description: "A sought-after posek, lecturer, and mohel who received semicha from Beis Medrash Gavoha of Lakewood. He trained with PUAH\u2019s rabbanim in Jerusalem and now\u2026",
+    description: "Ruv of Bais Medrash Ahavas Torah, Passaic, NJ. A sought-after posek, lecturer, and mohel who received semicha from Beis Medrash Gavoha of Lakewood\u2026",
   },
   'rabbi-dovid-bogopulsky': {
     title: "Rabbi Dovid Bogopulsky | Regional Director, Florida | PUAH",
