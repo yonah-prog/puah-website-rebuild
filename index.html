@@ -547,6 +547,16 @@
     #page-about-team .card.center,#page-svc-guidance .card.center{text-align:left;}
   #page-about-endorsements .media.avatar{display:none;}
   #page-about-endorsements .card{padding:20px 22px;text-align:left;}
+  /* people cards on phones: photo beside name and title in a compact row; cards without a photo keep the text in line */
+  @media(max-width:860px){
+    #page-about-team .card.center,#page-svc-guidance .card.center{display:grid;grid-template-columns:64px 1fr;column-gap:16px;align-items:center;padding:18px 20px;text-align:left;}
+    #page-about-team .card.center > *,#page-svc-guidance .card.center > *{grid-column:2;min-width:0;}
+    #page-about-team .card.center > .media.avatar,#page-svc-guidance .card.center > .media.avatar{grid-column:1;grid-row:1 / span 2;width:64px;height:64px;margin:0 !important;align-self:center;}
+    #page-about-team .card.center > .media.avatar + *,#page-svc-guidance .card.center > .media.avatar + *{align-self:end;margin-bottom:2px;}
+    #page-about-team .card.center > .media.avatar + * + *,#page-svc-guidance .card.center > .media.avatar + * + *{align-self:start;justify-self:start;}
+    #page-about-team .card.center > .tag,#page-svc-guidance .card.center > .tag{justify-self:start;}
+    #page-about-team .card.center > p,#page-about-team .card.center > a,#page-svc-guidance .card.center > p,#page-svc-guidance .card.center > a{grid-column:1 / -1;}
+  }
 
   /* numbers, quotes, icons */
   .v2 .stat{font-family:"Inter",sans-serif;font-weight:300;letter-spacing:-.03em;color:var(--v2-ink);}
