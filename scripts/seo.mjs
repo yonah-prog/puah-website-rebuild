@@ -168,7 +168,7 @@ export const META = {
     description: "Rabbi of The Roslyn Synagogue in Roslyn Heights, NY, since 2021, succeeding its founding rabbi. Raised in Woodmere, he studied at Yeshivat Sha\u2019alvim\u2026",
   },
   'rabbi-gideon-weitzman': {
-    title: "Rabbi Gideon Weitzman | Rabbinic Advisor | PUAH",
+    title: "Rabbi Gideon Weitzman | Rabbinic Advisor, Head of English Dept. | PUAH",
     description: "Heads PUAH's English-speaking section in Israel and is rabbi of the Merkaz Modiin Synagogue. Born in Britain, he studied at Yeshivat Beit El, received\u2026",
   },
   'rabbi-elchanan-lewis': {

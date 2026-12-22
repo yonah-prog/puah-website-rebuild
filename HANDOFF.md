@@ -20,7 +20,9 @@ node scripts/build.mjs && node scripts/serve.mjs 8765   # local preview at http:
   https://americanfriendsofpuah.networkforgood.com/projects/31029-tough-questions-real-answers.
 
 ## To do
-1. Still waiting on PUAH (see `REVIEW-ROUND-4.md`): Elimor Ryzman's bio and photo;
-   whether `img/photos/denise-h.jpg` is Denise Hirsch; Brian Levine's Drive photos.
+1. Still waiting on PUAH (see `REVIEW-ROUND-4.md`): Elimor Ryzman's bio; Brian Levine's Drive photos.
+   Staff headshots (8, from the "PUAH Staff Website Photos" Drive folder, Dec 22) are in `img/staff/`.
+   `img/photos/denise-h.jpg` is Denise Hirsch (matches her staff headshot).
+   Still no photo: Lisa Friedman, Ahuva Goldstein, Aryeh Noyek, Shulamis Mayerfeld.
 2. `images/` (20 MB of original photos, already converted into `img/`) is not in git; it is only on
    the old Mac. Copy it over if you want the originals.
