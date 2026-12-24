@@ -16,7 +16,7 @@ node scripts/build.mjs && node scripts/serve.mjs 8765   # local preview at http:
   `~/.claude/projects/<this-folder's-path-with-dashes>/memory/`.
 
 ## Campaign popup (running since 2026-12-24)
-- End-of-year popup ("Keep the miracle going", `img/keep-the-miracle-going.jpg`) links to https://causematch.com/EOY26.
+- End-of-year popup ("Keep the miracle going", `img/keep-the-miracle-going-v2.jpg`) links to https://causematch.com/EOY26.
   It has no end date: delete the END OF YEAR 2026 block at the bottom of `index.html` to stop it.
 - The Chanukah 2026 / Spin for a Miracle popup was removed on 2026-12-15 and all 5 Donate links are back on
   https://americanfriendsofpuah.networkforgood.com/projects/31029-tough-questions-real-answers.
