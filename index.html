@@ -3719,5 +3719,39 @@
 })();
 </script>
 
+<!-- END OF YEAR 2026 CAMPAIGN POPUP (temporary). Shows once per visit on every page and keeps running until this
+     block is deleted. Only the popup points to https://causematch.com/EOY26; the Donate buttons are unchanged. -->
+<style>
+  .cpop{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(6,14,40,.62);}
+  .cpop.on{display:flex;}
+  .cpop-box{position:relative;width:min(560px,100%,calc((100vh - 90px)*1.162));border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);background:#0a1fb0;}
+  .cpop-box img{display:block;width:100%;height:auto;}
+  .cpop-cta{display:block;text-align:center;padding:14px 18px;background:#f0b13f;color:#0a1a6e;font-weight:700;letter-spacing:.02em;text-decoration:none;}
+  .cpop-cta:hover{background:#ffc35a;}
+  .cpop-x{position:absolute;z-index:1;top:10px;right:10px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#0a1a6e;font-size:24px;line-height:38px;cursor:pointer;}
+  .cpop-x:hover{background:#fff;}
+</style>
+<div class="cpop" id="cpop" role="dialog" aria-modal="true" aria-label="Keep the miracle going: support PUAH">
+  <div class="cpop-box">
+    <button class="cpop-x" type="button" aria-label="Close">&times;</button>
+    <a href="https://causematch.com/EOY26" target="_blank" rel="noopener"><img src="img/keep-the-miracle-going.jpg" alt="PUAH: Keep the miracle going. Support PUAH." width="1120" height="964"></a>
+    <a class="cpop-cta" href="https://causematch.com/EOY26" target="_blank" rel="noopener">Donate now →</a>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='puah-eoy26-seen';
+  try{ if(sessionStorage.getItem(KEY)){ return; } }catch(e){}
+  var p=document.getElementById('cpop'), last=null;
+  function close(){ p.classList.remove('on'); document.body.style.overflow=''; if(last&&last.focus){ last.focus(); } }
+  p.querySelector('.cpop-x').onclick=close;
+  p.addEventListener('click',function(e){ if(e.target===p||e.target.closest('a')){ close(); } });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&p.classList.contains('on')){ close(); } });
+  setTimeout(function(){
+    try{ sessionStorage.setItem(KEY,'1'); }catch(e){}
+    last=document.activeElement; p.classList.add('on'); document.body.style.overflow='hidden'; p.querySelector('.cpop-x').focus();
+  },1200);
+})();
+</script>
 </body>
 </html>
