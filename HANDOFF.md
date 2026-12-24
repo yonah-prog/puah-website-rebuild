@@ -18,8 +18,9 @@ node scripts/build.mjs && node scripts/serve.mjs 8765   # local preview at http:
 ## Campaign popup (running since 2026-12-24)
 - End-of-year popup ("Keep the miracle going", `img/keep-the-miracle-going-v2.jpg`) links to https://causematch.com/EOY26.
   It has no end date: delete the END OF YEAR 2026 block at the bottom of `index.html` to stop it.
-- The Chanukah 2026 / Spin for a Miracle popup was removed on 2026-12-15 and all 5 Donate links are back on
-  https://americanfriendsofpuah.networkforgood.com/projects/31029-tough-questions-real-answers.
+- Since 2026-12-24 every Donate link on the site also points to https://causematch.com/EOY26.
+  When the campaign ends, replace `https://causematch.com/EOY26` in `index.html` with the normal donation page,
+  https://americanfriendsofpuah.networkforgood.com/projects/31029-tough-questions-real-answers, and delete the popup block.
 
 ## To do
 1. Still waiting on PUAH (see `REVIEW-ROUND-4.md`): Elimor Ryzman's bio; Brian Levine's Drive photos.
